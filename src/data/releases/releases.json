@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "lastUpdated": "2026-11-28T15:43:24.444Z",
+  "lastUpdated": "2026-11-29T15:44:13.919Z",
   "applications": {
     "audacious": {
       "name": "Audacious",
-      "lastFetch": "2026-11-28T15:43:24.883Z",
+      "lastFetch": "2026-11-29T15:44:14.338Z",
       "sourceUrl": "https://api.github.com/repos/audacious-media-player/audacious/releases",
       "releases": [
         {
@@ -67,7 +67,7 @@
     },
     "audacity": {
       "name": "Audacity",
-      "lastFetch": "2026-11-28T15:43:25.555Z",
+      "lastFetch": "2026-11-29T15:44:14.922Z",
       "sourceUrl": "https://api.github.com/repos/audacity/audacity/releases",
       "releases": [
         {
@@ -214,7 +214,7 @@
     },
     "bespokesynth": {
       "name": "BespokeSynth",
-      "lastFetch": "2026-11-28T15:43:25.837Z",
+      "lastFetch": "2026-11-29T15:44:15.271Z",
       "sourceUrl": "https://api.github.com/repos/BespokeSynth/BespokeSynth/releases",
       "releases": [
         {
@@ -256,7 +256,7 @@
     },
     "cardinal": {
       "name": "Cardinal",
-      "lastFetch": "2026-11-28T15:43:26.353Z",
+      "lastFetch": "2026-11-29T15:44:15.765Z",
       "sourceUrl": "https://api.github.com/repos/DISTRHO/Cardinal/releases",
       "releases": [
         {
@@ -403,7 +403,7 @@
     },
     "carla": {
       "name": "Carla",
-      "lastFetch": "2026-11-28T15:43:26.773Z",
+      "lastFetch": "2026-11-29T15:44:16.176Z",
       "sourceUrl": "https://api.github.com/repos/falkTX/Carla/releases",
       "releases": [
         {
@@ -550,7 +550,7 @@
     },
     "clementine": {
       "name": "Clementine",
-      "lastFetch": "2026-11-28T15:43:29.070Z",
+      "lastFetch": "2026-11-29T15:44:18.524Z",
       "sourceUrl": "https://api.github.com/repos/clementine-player/Clementine/releases",
       "releases": [
         {
@@ -585,7 +585,7 @@
     },
     "cmus": {
       "name": "cmus",
-      "lastFetch": "2026-11-28T15:43:29.319Z",
+      "lastFetch": "2026-11-29T15:44:18.743Z",
       "sourceUrl": "https://api.github.com/repos/cmus/cmus/releases",
       "releases": [
         {
@@ -655,7 +655,7 @@
     },
     "giada": {
       "name": "Giada",
-      "lastFetch": "2026-11-28T15:43:29.757Z",
+      "lastFetch": "2026-11-29T15:44:19.219Z",
       "sourceUrl": "https://api.github.com/repos/monocasual/giada/releases",
       "releases": [
         {
@@ -802,7 +802,7 @@
     },
     "guitarix": {
       "name": "Guitarix",
-      "lastFetch": "2026-11-28T15:43:30.068Z",
+      "lastFetch": "2026-11-29T15:44:19.431Z",
       "sourceUrl": "https://api.github.com/repos/brummer10/guitarix/releases",
       "releases": [
         {
@@ -892,7 +892,7 @@
     },
     "hydrogen": {
       "name": "Hydrogen",
-      "lastFetch": "2026-11-28T15:43:30.702Z",
+      "lastFetch": "2026-11-29T15:44:19.978Z",
       "sourceUrl": "https://api.github.com/repos/hydrogen-music/hydrogen/releases",
       "releases": [
         {
@@ -1011,7 +1011,7 @@
     },
     "lmms": {
       "name": "LMMS",
-      "lastFetch": "2026-11-28T15:43:31.119Z",
+      "lastFetch": "2026-11-29T15:44:20.397Z",
       "sourceUrl": "https://api.github.com/repos/LMMS/lmms/releases",
       "releases": [
         {
@@ -1158,7 +1158,7 @@
     },
     "mixxx": {
       "name": "Mixxx",
-      "lastFetch": "2026-11-28T15:43:31.439Z",
+      "lastFetch": "2026-11-29T15:44:20.662Z",
       "sourceUrl": "https://api.github.com/repos/mixxxdj/mixxx/releases",
       "releases": [
         {
@@ -1305,7 +1305,7 @@
     },
     "muse": {
       "name": "MusE",
-      "lastFetch": "2026-11-28T15:43:31.746Z",
+      "lastFetch": "2026-11-29T15:44:20.901Z",
       "sourceUrl": "https://api.github.com/repos/muse-sequencer/muse/releases",
       "releases": [
         {
@@ -1361,7 +1361,7 @@
     },
     "musescore": {
       "name": "MuseScore",
-      "lastFetch": "2026-11-28T15:43:32.472Z",
+      "lastFetch": "2026-11-29T15:44:21.474Z",
       "sourceUrl": "https://api.github.com/repos/musescore/MuseScore/releases",
       "releases": [
         {
@@ -1508,7 +1508,7 @@
     },
     "picard": {
       "name": "MusicBrainz Picard",
-      "lastFetch": "2026-11-28T15:43:33.977Z",
+      "lastFetch": "2026-11-29T15:44:22.167Z",
       "sourceUrl": "https://api.github.com/repos/metabrainz/picard/releases",
       "releases": [
         {
@@ -1655,7 +1655,7 @@
     },
     "qmplay2": {
       "name": "QMPlay2",
-      "lastFetch": "2026-11-28T15:43:34.694Z",
+      "lastFetch": "2026-11-29T15:44:22.844Z",
       "sourceUrl": "https://api.github.com/repos/zaps166/QMPlay2/releases",
       "releases": [
         {
@@ -1802,7 +1802,7 @@
     },
     "strawberry": {
       "name": "Strawberry",
-      "lastFetch": "2026-11-28T15:43:36.467Z",
+      "lastFetch": "2026-11-29T15:44:24.571Z",
       "sourceUrl": "https://api.github.com/repos/strawberrymusicplayer/strawberry/releases",
       "releases": [
         {
@@ -1949,7 +1949,7 @@
     },
     "surge": {
       "name": "Surge",
-      "lastFetch": "2026-11-28T15:43:36.752Z",
+      "lastFetch": "2026-11-29T15:44:24.827Z",
       "sourceUrl": "https://api.github.com/repos/surge-synthesizer/surge/releases",
       "releases": [
         {
@@ -1963,7 +1963,7 @@
     },
     "zynaddsubfx": {
       "name": "ZynAddSubFX",
-      "lastFetch": "2026-11-28T15:43:37.139Z",
+      "lastFetch": "2026-11-29T15:44:25.151Z",
       "sourceUrl": "https://api.github.com/repos/zynaddsubfx/zynaddsubfx/releases",
       "releases": [
         {
@@ -1977,7 +1977,7 @@
     },
     "caddy": {
       "name": "Caddy",
-      "lastFetch": "2026-11-28T15:43:40.525Z",
+      "lastFetch": "2026-11-29T15:44:28.895Z",
       "sourceUrl": "https://api.github.com/repos/caddyserver/caddy/releases",
       "releases": [
         {
@@ -2124,7 +2124,7 @@
     },
     "casaos": {
       "name": "CasaOS",
-      "lastFetch": "2026-11-28T15:43:41.255Z",
+      "lastFetch": "2026-11-29T15:44:29.650Z",
       "sourceUrl": "https://api.github.com/repos/IceWhaleTech/CasaOS/releases",
       "releases": [
         {
@@ -2271,7 +2271,7 @@
     },
     "dockge": {
       "name": "Dockge",
-      "lastFetch": "2026-11-28T15:43:41.523Z",
+      "lastFetch": "2026-11-29T15:44:29.918Z",
       "sourceUrl": "https://api.github.com/repos/louislam/dockge/releases",
       "releases": [
         {
@@ -2376,7 +2376,7 @@
     },
     "forgejo": {
       "name": "Forgejo",
-      "lastFetch": "2026-11-28T15:43:42.583Z",
+      "lastFetch": "2026-11-29T15:44:31.677Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/forgejo/forgejo/releases",
       "releases": [
         {
@@ -2523,7 +2523,7 @@
     },
     "gitea": {
       "name": "Gitea",
-      "lastFetch": "2026-11-28T15:43:46.609Z",
+      "lastFetch": "2026-11-29T15:44:35.338Z",
       "sourceUrl": "https://api.github.com/repos/go-gitea/gitea/releases",
       "releases": [
         {
@@ -2670,7 +2670,7 @@
     },
     "home-assistant": {
       "name": "Home Assistant",
-      "lastFetch": "2026-11-28T15:43:47.025Z",
+      "lastFetch": "2026-11-29T15:44:35.650Z",
       "sourceUrl": "https://api.github.com/repos/home-assistant/core/releases",
       "releases": [
         {
@@ -2817,7 +2817,7 @@
     },
     "jellyfin": {
       "name": "Jellyfin",
-      "lastFetch": "2026-11-28T15:43:47.696Z",
+      "lastFetch": "2026-11-29T15:44:36.271Z",
       "sourceUrl": "https://api.github.com/repos/jellyfin/jellyfin/releases",
       "releases": [
         {
@@ -2964,7 +2964,7 @@
     },
     "memos": {
       "name": "Memos",
-      "lastFetch": "2026-11-28T15:43:48.319Z",
+      "lastFetch": "2026-11-29T15:44:36.769Z",
       "sourceUrl": "https://api.github.com/repos/usememos/memos/releases",
       "releases": [
         {
@@ -3111,7 +3111,7 @@
     },
     "minio": {
       "name": "MinIO",
-      "lastFetch": "2026-11-28T15:43:51.278Z",
+      "lastFetch": "2026-11-29T15:44:39.463Z",
       "sourceUrl": "https://api.github.com/repos/minio/minio/releases",
       "releases": [
         {
@@ -3258,7 +3258,7 @@
     },
     "nextcloud-server": {
       "name": "Nextcloud Server",
-      "lastFetch": "2026-11-28T15:43:51.611Z",
+      "lastFetch": "2026-11-29T15:44:39.732Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/server/releases",
       "releases": [
         {
@@ -3405,7 +3405,7 @@
     },
     "openproject": {
       "name": "OpenProject",
-      "lastFetch": "2026-11-28T15:43:52.109Z",
+      "lastFetch": "2026-11-29T15:44:40.262Z",
       "sourceUrl": "https://api.github.com/repos/opf/openproject/releases",
       "releases": [
         {
@@ -3552,7 +3552,7 @@
     },
     "owncast": {
       "name": "Owncast",
-      "lastFetch": "2026-11-28T15:43:52.472Z",
+      "lastFetch": "2026-11-29T15:44:40.559Z",
       "sourceUrl": "https://api.github.com/repos/owncast/owncast/releases",
       "releases": [
         {
@@ -3699,7 +3699,7 @@
     },
     "owncloud-ocis": {
       "name": "ownCloud oCIS",
-      "lastFetch": "2026-11-28T15:43:53.763Z",
+      "lastFetch": "2026-11-29T15:44:42.009Z",
       "sourceUrl": "https://api.github.com/repos/owncloud/ocis/releases",
       "releases": [
         {
@@ -3846,7 +3846,7 @@
     },
     "peertube": {
       "name": "PeerTube",
-      "lastFetch": "2026-11-28T15:43:54.416Z",
+      "lastFetch": "2026-11-29T15:44:42.685Z",
       "sourceUrl": "https://api.github.com/repos/Chocobozzz/PeerTube/releases",
       "releases": [
         {
@@ -3993,7 +3993,7 @@
     },
     "pixelfed": {
       "name": "Pixelfed",
-      "lastFetch": "2026-11-28T15:43:54.872Z",
+      "lastFetch": "2026-11-29T15:44:43.022Z",
       "sourceUrl": "https://api.github.com/repos/pixelfed/pixelfed/releases",
       "releases": [
         {
@@ -4140,7 +4140,7 @@
     },
     "runtipi": {
       "name": "Runtipi",
-      "lastFetch": "2026-11-28T15:43:55.651Z",
+      "lastFetch": "2026-11-29T15:44:43.755Z",
       "sourceUrl": "https://api.github.com/repos/meienberger/runtipi/releases",
       "releases": [
         {
@@ -4287,7 +4287,7 @@
     },
     "seafile": {
       "name": "Seafile",
-      "lastFetch": "2026-11-28T15:43:55.952Z",
+      "lastFetch": "2026-11-29T15:44:44.087Z",
       "sourceUrl": "https://api.github.com/repos/haiwen/seafile/releases",
       "releases": [
         {
@@ -4434,7 +4434,7 @@
     },
     "traefik": {
       "name": "Traefik",
-      "lastFetch": "2026-11-28T15:43:57.155Z",
+      "lastFetch": "2026-11-29T15:44:45.433Z",
       "sourceUrl": "https://api.github.com/repos/traefik/traefik/releases",
       "releases": [
         {
@@ -4581,7 +4581,7 @@
     },
     "vikunja": {
       "name": "Vikunja",
-      "lastFetch": "2026-11-28T15:43:57.815Z",
+      "lastFetch": "2026-11-29T15:44:46.014Z",
       "sourceUrl": "https://api.github.com/repos/go-vikunja/vikunja/releases",
       "releases": [
         {
@@ -4679,7 +4679,7 @@
     },
     "wallabag": {
       "name": "Wallabag",
-      "lastFetch": "2026-11-28T15:43:58.230Z",
+      "lastFetch": "2026-11-29T15:44:46.467Z",
       "sourceUrl": "https://api.github.com/repos/wallabag/wallabag/releases",
       "releases": [
         {
@@ -4826,7 +4826,7 @@
     },
     "akkoma": {
       "name": "Akkoma",
-      "lastFetch": "2026-11-28T15:43:58.808Z",
+      "lastFetch": "2026-11-29T15:44:47.036Z",
       "sourceUrl": "https://akkoma.dev/api/v1/repos/AkkomaGang/akkoma/releases",
       "releases": [
         {
@@ -4973,7 +4973,7 @@
     },
     "bigbluebutton": {
       "name": "BigBlueButton",
-      "lastFetch": "2026-11-28T15:43:59.391Z",
+      "lastFetch": "2026-11-29T15:44:47.557Z",
       "sourceUrl": "https://api.github.com/repos/bigbluebutton/bigbluebutton/releases",
       "releases": [
         {
@@ -5120,7 +5120,7 @@
     },
     "chatwoot": {
       "name": "Chatwoot",
-      "lastFetch": "2026-11-28T15:43:59.783Z",
+      "lastFetch": "2026-11-29T15:44:48.007Z",
       "sourceUrl": "https://api.github.com/repos/chatwoot/chatwoot/releases",
       "releases": [
         {
@@ -5267,7 +5267,7 @@
     },
     "conversations": {
       "name": "Conversations",
-      "lastFetch": "2026-11-28T15:44:00.241Z",
+      "lastFetch": "2026-11-29T15:44:48.674Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/iNPUTmice/Conversations/releases",
       "releases": [
         {
@@ -5316,7 +5316,7 @@
     },
     "element": {
       "name": "Element",
-      "lastFetch": "2026-11-28T15:44:00.924Z",
+      "lastFetch": "2026-11-29T15:44:49.282Z",
       "sourceUrl": "https://api.github.com/repos/element-hq/element-desktop/releases",
       "releases": [
         {
@@ -5463,7 +5463,7 @@
     },
     "firefish": {
       "name": "Firefish",
-      "lastFetch": "2026-11-28T15:44:02.570Z",
+      "lastFetch": "2026-11-29T15:44:50.742Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/firefish/firefish/releases",
       "releases": [
         {
@@ -5610,7 +5610,7 @@
     },
     "gotify": {
       "name": "Gotify",
-      "lastFetch": "2026-11-28T15:44:03.113Z",
+      "lastFetch": "2026-11-29T15:44:51.259Z",
       "sourceUrl": "https://api.github.com/repos/gotify/server/releases",
       "releases": [
         {
@@ -5757,7 +5757,7 @@
     },
     "jitsi-meet": {
       "name": "Jitsi Meet",
-      "lastFetch": "2026-11-28T15:44:03.650Z",
+      "lastFetch": "2026-11-29T15:44:51.725Z",
       "sourceUrl": "https://api.github.com/repos/jitsi/jitsi-meet/releases",
       "releases": [
         {
@@ -5904,7 +5904,7 @@
     },
     "mastodon": {
       "name": "Mastodon",
-      "lastFetch": "2026-11-28T15:44:04.173Z",
+      "lastFetch": "2026-11-29T15:44:52.152Z",
       "sourceUrl": "https://api.github.com/repos/mastodon/mastodon/releases",
       "releases": [
         {
@@ -6051,7 +6051,7 @@
     },
     "mattermost": {
       "name": "Mattermost",
-      "lastFetch": "2026-11-28T15:44:04.727Z",
+      "lastFetch": "2026-11-29T15:44:52.624Z",
       "sourceUrl": "https://api.github.com/repos/mattermost/mattermost/releases",
       "releases": [
         {
@@ -6198,7 +6198,7 @@
     },
     "misskey": {
       "name": "Misskey",
-      "lastFetch": "2026-11-28T15:44:05.169Z",
+      "lastFetch": "2026-11-29T15:44:53.043Z",
       "sourceUrl": "https://api.github.com/repos/misskey-dev/misskey/releases",
       "releases": [
         {
@@ -6324,7 +6324,7 @@
     },
     "movim": {
       "name": "Movim",
-      "lastFetch": "2026-11-28T15:44:05.449Z",
+      "lastFetch": "2026-11-29T15:44:53.332Z",
       "sourceUrl": "https://api.github.com/repos/movim/movim/releases",
       "releases": [
         {
@@ -6471,7 +6471,7 @@
     },
     "nextcloud-talk": {
       "name": "Nextcloud Talk",
-      "lastFetch": "2026-11-28T15:44:05.974Z",
+      "lastFetch": "2026-11-29T15:44:53.908Z",
       "sourceUrl": "https://api.github.com/repos/nextcloud/spreed/releases",
       "releases": [
         {
@@ -6618,7 +6618,7 @@
     },
     "openfire": {
       "name": "Openfire",
-      "lastFetch": "2026-11-28T15:44:07.187Z",
+      "lastFetch": "2026-11-29T15:44:54.759Z",
       "sourceUrl": "https://api.github.com/repos/igniterealtime/Openfire/releases",
       "releases": [
         {
@@ -6765,7 +6765,7 @@
     },
     "profanity": {
       "name": "Profanity",
-      "lastFetch": "2026-11-28T15:44:07.542Z",
+      "lastFetch": "2026-11-29T15:44:55.077Z",
       "sourceUrl": "https://api.github.com/repos/profanity-im/profanity/releases",
       "releases": [
         {
@@ -6912,7 +6912,7 @@
     },
     "rocket-chat": {
       "name": "Rocket.Chat",
-      "lastFetch": "2026-11-28T15:44:08.023Z",
+      "lastFetch": "2026-11-29T15:44:55.543Z",
       "sourceUrl": "https://api.github.com/repos/RocketChat/Rocket.Chat/releases",
       "releases": [
         {
@@ -7059,7 +7059,7 @@
     },
     "signal": {
       "name": "Signal",
-      "lastFetch": "2026-11-28T15:44:08.423Z",
+      "lastFetch": "2026-11-29T15:44:55.860Z",
       "sourceUrl": "https://api.github.com/repos/signalapp/Signal-Desktop/releases",
       "releases": [
         {
@@ -7206,7 +7206,7 @@
     },
     "telegram-desktop": {
       "name": "Telegram Desktop",
-      "lastFetch": "2026-11-28T15:44:09.136Z",
+      "lastFetch": "2026-11-29T15:44:56.620Z",
       "sourceUrl": "https://api.github.com/repos/telegramdesktop/tdesktop/releases",
       "releases": [
         {
@@ -7353,7 +7353,7 @@
     },
     "wire": {
       "name": "Wire",
-      "lastFetch": "2026-11-28T15:44:09.775Z",
+      "lastFetch": "2026-11-29T15:44:57.191Z",
       "sourceUrl": "https://api.github.com/repos/wireapp/wire-desktop/releases",
       "releases": [
         {
@@ -7500,7 +7500,7 @@
     },
     "zulip": {
       "name": "Zulip",
-      "lastFetch": "2026-11-28T15:44:10.210Z",
+      "lastFetch": "2026-11-29T15:44:57.691Z",
       "sourceUrl": "https://api.github.com/repos/zulip/zulip/releases",
       "releases": [
         {
@@ -7647,7 +7647,7 @@
     },
     "brl-cad": {
       "name": "BRL-CAD",
-      "lastFetch": "2026-11-28T15:44:10.779Z",
+      "lastFetch": "2026-11-29T15:44:58.197Z",
       "sourceUrl": "https://api.github.com/repos/BRL-CAD/brlcad/releases",
       "releases": [
         {
@@ -7794,7 +7794,7 @@
     },
     "freecad": {
       "name": "FreeCAD",
-      "lastFetch": "2026-11-28T15:44:11.921Z",
+      "lastFetch": "2026-11-29T15:44:59.357Z",
       "sourceUrl": "https://api.github.com/repos/FreeCAD/FreeCAD/releases",
       "releases": [
         {
@@ -7849,9 +7849,16 @@
     },
     "ghdl": {
       "name": "GHDL",
-      "lastFetch": "2026-11-28T15:44:12.665Z",
+      "lastFetch": "2026-11-29T15:44:59.958Z",
       "sourceUrl": "https://api.github.com/repos/ghdl/ghdl/releases",
       "releases": [
+        {
+          "version": "v6.1.0",
+          "name": "v6.1.0",
+          "releaseDate": "2026-11-28T16:12:28Z",
+          "releaseUrl": "https://github.com/ghdl/ghdl/releases/tag/v6.1.0",
+          "releaseNotes": "\n\n# GHDL 6.1.0\n\n![GitHub Downloads (all assets, specific tag)](https://img.shields.io/github/downloads/ghdl/ghdl/v6.1.0/total)\n\n\nGHDL offers the simulator and synthesis tool for VHDL. GHDL can be built for various backends:\n* `gcc` - using the GCC compiler framework\n* `mcode` - in memory code generation\n* `llvm` - using the LLVM compiler framework\n* `llvm-jit` - using the LLVM compiler framework, but in memory\n\nThe following asset categories are provided for GHDL:\n* macOS aarch64 builds as TAR/GZ file\n* Ubuntu 24.04 LTS builds as TAR/GZ file\n* Ubuntu 26.04 LTS builds as TAR/GZ file\n* Windows builds for standalone usage (without MSYS2) as ZIP file\n* MSYS2/UCRT64 packages as TAR/ZST file\n\n\n## Docker Images\n\nLatest docker images at pushed to [Docker Hub - ghdl/ghdl:latest](https://hub.docker.com/r/ghdl/ghdl/tags).\n\n| Backend  | Ubuntu 22.04                        | Ubuntu 24.04                        | Ubuntu 26.04                        |\n|----------|-------------------------------------|-------------------------------------|-------------------------------------|\n| mcode    | `ghdl:6.1.0-mcode-ubuntu-22.04`    | `ghdl:6.1.0-mcode-ubuntu-24.04`    | `ghdl:6.1.0-mcode-ubuntu-26.04`    |\n| llvm     | `ghdl:6.1.0-llvm-ubuntu-22.04`     | `ghdl:6.1.0-llvm-ubuntu-24.04`     | `ghdl:6.1.0-llvm-ubuntu-26.04`     |\n| llvm-jit | `ghdl:6.1.0-llvm-jit-ubuntu-22.04` | `ghdl:6.1.0-llvm-jit-ubuntu-24.04` | `ghdl:6.1.0-llvm-jit-ubuntu-26.04` |\n| gcc      | `ghdl:6.1.0-gcc-ubuntu-22.04`      | `ghdl:6.1.0-gcc-ubuntu-24.04`      | `ghdl:6.1.0-gcc-ubuntu-26.04`      |\n\n\n# pyGHDL 6.1.0\n\nThe Python package `pyGHDL` offers Python binding (`pyGHDL.libghdl`) to a `libghdl` shared library (`*.so`/`*.dll`).\nIn addition to the low-level binding layer, pyGHDL offers:\n* a Language Server Protocol (LSP) instance for e.g. live code checking by editors\n* a Code Document Object Model (CodeDOM) based on [pyVHDLModel](https://github.com/VHDL/pyVHDLModel)\n\nThe following asset categories are provided for pyGHDL:\n* Platform specific Python wheel package for Ubuntu incl. `pyGHDL...so`\n* Platform specific Python wheel package for Windows incl. `pyGHDL...dll`\n* Platform specific Python wheel package for Windows + MSYS2 (UCRT64) incl. `pyGHDL...dll`\n"
+        },
         {
           "version": "v6.0.0",
           "name": "v6.0.0",
@@ -7954,7 +7961,7 @@
     },
     "horizon-eda": {
       "name": "Horizon EDA",
-      "lastFetch": "2026-11-28T15:44:13.016Z",
+      "lastFetch": "2026-11-29T15:45:00.212Z",
       "sourceUrl": "https://api.github.com/repos/horizon-eda/horizon/releases",
       "releases": [
         {
@@ -8087,7 +8094,7 @@
     },
     "iverilog": {
       "name": "Icarus Verilog",
-      "lastFetch": "2026-11-28T15:44:13.281Z",
+      "lastFetch": "2026-11-29T15:45:00.426Z",
       "sourceUrl": "https://api.github.com/repos/steveicarus/iverilog/releases",
       "releases": [
         {
@@ -8115,7 +8122,7 @@
     },
     "klayout": {
       "name": "KLayout",
-      "lastFetch": "2026-11-28T15:44:13.664Z",
+      "lastFetch": "2026-11-29T15:45:00.730Z",
       "sourceUrl": "https://api.github.com/repos/KLayout/klayout/releases",
       "releases": [
         {
@@ -8262,7 +8269,7 @@
     },
     "librecad": {
       "name": "LibreCAD",
-      "lastFetch": "2026-11-28T15:44:14.020Z",
+      "lastFetch": "2026-11-29T15:45:01.047Z",
       "sourceUrl": "https://api.github.com/repos/LibreCAD/LibreCAD/releases",
       "releases": [
         {
@@ -8360,7 +8367,7 @@
     },
     "librepcb": {
       "name": "LibrePCB",
-      "lastFetch": "2026-11-28T15:44:14.342Z",
+      "lastFetch": "2026-11-29T15:45:01.287Z",
       "sourceUrl": "https://api.github.com/repos/LibrePCB/LibrePCB/releases",
       "releases": [
         {
@@ -8479,7 +8486,7 @@
     },
     "linuxcnc": {
       "name": "LinuxCNC",
-      "lastFetch": "2026-11-28T15:44:14.707Z",
+      "lastFetch": "2026-11-29T15:45:01.618Z",
       "sourceUrl": "https://api.github.com/repos/LinuxCNC/linuxcnc/releases",
       "releases": [
         {
@@ -8521,7 +8528,7 @@
     },
     "nextpnr": {
       "name": "nextpnr",
-      "lastFetch": "2026-11-28T15:44:14.994Z",
+      "lastFetch": "2026-11-29T15:45:01.853Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/nextpnr/releases",
       "releases": [
         {
@@ -8612,7 +8619,7 @@
     },
     "octoprint": {
       "name": "OctoPrint",
-      "lastFetch": "2026-11-28T15:44:15.552Z",
+      "lastFetch": "2026-11-29T15:45:02.361Z",
       "sourceUrl": "https://api.github.com/repos/OctoPrint/OctoPrint/releases",
       "releases": [
         {
@@ -8765,7 +8772,7 @@
     },
     "openscad": {
       "name": "OpenSCAD",
-      "lastFetch": "2026-11-28T15:44:16.035Z",
+      "lastFetch": "2026-11-29T15:45:02.905Z",
       "sourceUrl": "https://api.github.com/repos/openscad/openscad/releases",
       "releases": [
         {
@@ -8849,7 +8856,7 @@
     },
     "prusaslicer": {
       "name": "PrusaSlicer",
-      "lastFetch": "2026-11-28T15:44:16.792Z",
+      "lastFetch": "2026-11-29T15:45:03.718Z",
       "sourceUrl": "https://api.github.com/repos/prusa3d/PrusaSlicer/releases",
       "releases": [
         {
@@ -8996,7 +9003,7 @@
     },
     "qucs-s": {
       "name": "Qucs-S",
-      "lastFetch": "2026-11-28T15:44:17.211Z",
+      "lastFetch": "2026-11-29T15:45:04.138Z",
       "sourceUrl": "https://api.github.com/repos/ra3xdh/qucs_s/releases",
       "releases": [
         {
@@ -9143,7 +9150,7 @@
     },
     "slic3r": {
       "name": "Slic3r",
-      "lastFetch": "2026-11-28T15:44:17.456Z",
+      "lastFetch": "2026-11-29T15:45:04.344Z",
       "sourceUrl": "https://api.github.com/repos/slic3r/Slic3r/releases",
       "releases": [
         {
@@ -9157,7 +9164,7 @@
     },
     "solvespace": {
       "name": "SolveSpace",
-      "lastFetch": "2026-11-28T15:44:17.730Z",
+      "lastFetch": "2026-11-29T15:45:04.664Z",
       "sourceUrl": "https://api.github.com/repos/solvespace/solvespace/releases",
       "releases": [
         {
@@ -9226,7 +9233,7 @@
     },
     "yosys": {
       "name": "Yosys",
-      "lastFetch": "2026-11-28T15:44:18.642Z",
+      "lastFetch": "2026-11-29T15:45:05.248Z",
       "sourceUrl": "https://api.github.com/repos/YosysHQ/yosys/releases",
       "releases": [
         {
@@ -9373,7 +9380,7 @@
     },
     "bat": {
       "name": "bat",
-      "lastFetch": "2026-11-28T15:44:19.254Z",
+      "lastFetch": "2026-11-29T15:45:05.790Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/bat/releases",
       "releases": [
         {
@@ -9520,7 +9527,7 @@
     },
     "curl": {
       "name": "curl",
-      "lastFetch": "2026-11-28T15:44:20.046Z",
+      "lastFetch": "2026-11-29T15:45:06.462Z",
       "sourceUrl": "https://api.github.com/repos/curl/curl/releases",
       "releases": [
         {
@@ -9667,7 +9674,7 @@
     },
     "eza": {
       "name": "eza",
-      "lastFetch": "2026-11-28T15:44:20.815Z",
+      "lastFetch": "2026-11-29T15:45:07.252Z",
       "sourceUrl": "https://api.github.com/repos/eza-community/eza/releases",
       "releases": [
         {
@@ -9814,7 +9821,7 @@
     },
     "fd": {
       "name": "fd",
-      "lastFetch": "2026-11-28T15:44:21.430Z",
+      "lastFetch": "2026-11-29T15:45:07.822Z",
       "sourceUrl": "https://api.github.com/repos/sharkdp/fd/releases",
       "releases": [
         {
@@ -9961,7 +9968,7 @@
     },
     "fzf": {
       "name": "fzf",
-      "lastFetch": "2026-11-28T15:44:22.343Z",
+      "lastFetch": "2026-11-29T15:45:08.710Z",
       "sourceUrl": "https://api.github.com/repos/junegunn/fzf/releases",
       "releases": [
         {
@@ -10108,7 +10115,7 @@
     },
     "geany": {
       "name": "Geany",
-      "lastFetch": "2026-11-28T15:44:22.668Z",
+      "lastFetch": "2026-11-29T15:45:09.033Z",
       "sourceUrl": "https://api.github.com/repos/geany/geany/releases",
       "releases": [
         {
@@ -10255,7 +10262,7 @@
     },
     "helix": {
       "name": "Helix",
-      "lastFetch": "2026-11-28T15:44:23.041Z",
+      "lastFetch": "2026-11-29T15:45:09.399Z",
       "sourceUrl": "https://api.github.com/repos/helix-editor/helix/releases",
       "releases": [
         {
@@ -10402,7 +10409,7 @@
     },
     "kakoune": {
       "name": "Kakoune",
-      "lastFetch": "2026-11-28T15:44:23.352Z",
+      "lastFetch": "2026-11-29T15:45:09.722Z",
       "sourceUrl": "https://api.github.com/repos/mawww/kakoune/releases",
       "releases": [
         {
@@ -10549,7 +10556,7 @@
     },
     "lapce": {
       "name": "Lapce",
-      "lastFetch": "2026-11-28T15:44:23.898Z",
+      "lastFetch": "2026-11-29T15:45:10.331Z",
       "sourceUrl": "https://api.github.com/repos/lapce/lapce/releases",
       "releases": [
         {
@@ -10696,7 +10703,7 @@
     },
     "lazydocker": {
       "name": "lazydocker",
-      "lastFetch": "2026-11-28T15:44:24.364Z",
+      "lastFetch": "2026-11-29T15:45:10.754Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazydocker/releases",
       "releases": [
         {
@@ -10843,7 +10850,7 @@
     },
     "lazygit": {
       "name": "lazygit",
-      "lastFetch": "2026-11-28T15:44:25.309Z",
+      "lastFetch": "2026-11-29T15:45:11.774Z",
       "sourceUrl": "https://api.github.com/repos/jesseduffield/lazygit/releases",
       "releases": [
         {
@@ -10990,7 +10997,7 @@
     },
     "lite-xl": {
       "name": "Lite XL",
-      "lastFetch": "2026-11-28T15:44:26.120Z",
+      "lastFetch": "2026-11-29T15:45:12.502Z",
       "sourceUrl": "https://api.github.com/repos/lite-xl/lite-xl/releases",
       "releases": [
         {
@@ -11137,7 +11144,7 @@
     },
     "micro": {
       "name": "micro",
-      "lastFetch": "2026-11-28T15:44:26.941Z",
+      "lastFetch": "2026-11-29T15:45:13.358Z",
       "sourceUrl": "https://api.github.com/repos/zyedidia/micro/releases",
       "releases": [
         {
@@ -11284,7 +11291,7 @@
     },
     "neovim": {
       "name": "Neovim",
-      "lastFetch": "2026-11-28T15:44:27.769Z",
+      "lastFetch": "2026-11-29T15:45:13.980Z",
       "sourceUrl": "https://api.github.com/repos/neovim/neovim/releases",
       "releases": [
         {
@@ -11431,7 +11438,7 @@
     },
     "ripgrep": {
       "name": "ripgrep",
-      "lastFetch": "2026-11-28T15:44:28.352Z",
+      "lastFetch": "2026-11-29T15:45:14.649Z",
       "sourceUrl": "https://api.github.com/repos/BurntSushi/ripgrep/releases",
       "releases": [
         {
@@ -11578,7 +11585,7 @@
     },
     "spyder": {
       "name": "Spyder",
-      "lastFetch": "2026-11-28T15:44:29.112Z",
+      "lastFetch": "2026-11-29T15:45:15.412Z",
       "sourceUrl": "https://api.github.com/repos/spyder-ide/spyder/releases",
       "releases": [
         {
@@ -11725,7 +11732,7 @@
     },
     "tmux": {
       "name": "tmux",
-      "lastFetch": "2026-11-28T15:44:29.558Z",
+      "lastFetch": "2026-11-29T15:45:15.746Z",
       "sourceUrl": "https://api.github.com/repos/tmux/tmux/releases",
       "releases": [
         {
@@ -11878,7 +11885,7 @@
     },
     "vscodium": {
       "name": "VSCodium",
-      "lastFetch": "2026-11-28T15:44:36.940Z",
+      "lastFetch": "2026-11-29T15:45:23.638Z",
       "sourceUrl": "https://api.github.com/repos/VSCodium/vscodium/releases",
       "releases": [
         {
@@ -12025,7 +12032,7 @@
     },
     "zoxide": {
       "name": "zoxide",
-      "lastFetch": "2026-11-28T15:44:37.576Z",
+      "lastFetch": "2026-11-29T15:45:24.134Z",
       "sourceUrl": "https://api.github.com/repos/ajeetdsouza/zoxide/releases",
       "releases": [
         {
@@ -12172,7 +12179,7 @@
     },
     "actual-budget": {
       "name": "Actual Budget",
-      "lastFetch": "2026-11-28T15:44:38.199Z",
+      "lastFetch": "2026-11-29T15:45:24.656Z",
       "sourceUrl": "https://api.github.com/repos/actualbudget/actual/releases",
       "releases": [
         {
@@ -12325,7 +12332,7 @@
     },
     "bisq": {
       "name": "Bisq",
-      "lastFetch": "2026-11-28T15:44:39.340Z",
+      "lastFetch": "2026-11-29T15:45:25.848Z",
       "sourceUrl": "https://api.github.com/repos/bisq-network/bisq/releases",
       "releases": [
         {
@@ -12472,7 +12479,7 @@
     },
     "bitcoin-core": {
       "name": "Bitcoin Core",
-      "lastFetch": "2026-11-28T15:44:39.665Z",
+      "lastFetch": "2026-11-29T15:45:26.114Z",
       "sourceUrl": "https://api.github.com/repos/bitcoin/bitcoin/releases",
       "releases": [
         {
@@ -12619,7 +12626,7 @@
     },
     "btcpay-server": {
       "name": "BTCPay Server",
-      "lastFetch": "2026-11-28T15:44:40.139Z",
+      "lastFetch": "2026-11-29T15:45:26.512Z",
       "sourceUrl": "https://api.github.com/repos/btcpayserver/btcpayserver/releases",
       "releases": [
         {
@@ -12766,7 +12773,7 @@
     },
     "decred": {
       "name": "Decred",
-      "lastFetch": "2026-11-28T15:44:40.648Z",
+      "lastFetch": "2026-11-29T15:45:26.920Z",
       "sourceUrl": "https://api.github.com/repos/decred/dcrd/releases",
       "releases": [
         {
@@ -12919,7 +12926,7 @@
     },
     "gnucash": {
       "name": "GnuCash",
-      "lastFetch": "2026-11-28T15:44:42.082Z",
+      "lastFetch": "2026-11-29T15:45:27.877Z",
       "sourceUrl": "https://api.github.com/repos/GnuCash/gnucash/releases",
       "releases": [
         {
@@ -13066,7 +13073,7 @@
     },
     "go-ethereum": {
       "name": "Go-Ethereum",
-      "lastFetch": "2026-11-28T15:44:42.495Z",
+      "lastFetch": "2026-11-29T15:45:28.234Z",
       "sourceUrl": "https://api.github.com/repos/ethereum/go-ethereum/releases",
       "releases": [
         {
@@ -13213,7 +13220,7 @@
     },
     "hledger": {
       "name": "hledger",
-      "lastFetch": "2026-11-28T15:44:43.297Z",
+      "lastFetch": "2026-11-29T15:45:29.027Z",
       "sourceUrl": "https://api.github.com/repos/simonmichael/hledger/releases",
       "releases": [
         {
@@ -13360,7 +13367,7 @@
     },
     "joinmarket": {
       "name": "JoinMarket",
-      "lastFetch": "2026-11-28T15:44:43.694Z",
+      "lastFetch": "2026-11-29T15:45:29.398Z",
       "sourceUrl": "https://api.github.com/repos/JoinMarket-Org/joinmarket-clientserver/releases",
       "releases": [
         {
@@ -13507,7 +13514,7 @@
     },
     "kmymoney": {
       "name": "KMyMoney",
-      "lastFetch": "2026-11-28T15:44:44.323Z",
+      "lastFetch": "2026-11-29T15:45:30.120Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fkmymoney/releases",
       "releases": [
         {
@@ -13535,7 +13542,7 @@
     },
     "ledger": {
       "name": "Ledger",
-      "lastFetch": "2026-11-28T15:44:44.636Z",
+      "lastFetch": "2026-11-29T15:45:30.391Z",
       "sourceUrl": "https://api.github.com/repos/ledger/ledger/releases",
       "releases": [
         {
@@ -13682,7 +13689,7 @@
     },
     "lighthouse": {
       "name": "Lighthouse",
-      "lastFetch": "2026-11-28T15:44:46.001Z",
+      "lastFetch": "2026-11-29T15:45:31.780Z",
       "sourceUrl": "https://api.github.com/repos/sigp/lighthouse/releases",
       "releases": [
         {
@@ -13829,7 +13836,7 @@
     },
     "monero-gui": {
       "name": "Monero GUI Wallet",
-      "lastFetch": "2026-11-28T15:44:46.446Z",
+      "lastFetch": "2026-11-29T15:45:32.192Z",
       "sourceUrl": "https://api.github.com/repos/monero-project/monero-gui/releases",
       "releases": [
         {
@@ -13976,7 +13983,7 @@
     },
     "money-manager-ex": {
       "name": "Money Manager Ex",
-      "lastFetch": "2026-11-28T15:44:46.939Z",
+      "lastFetch": "2026-11-29T15:45:32.628Z",
       "sourceUrl": "https://api.github.com/repos/moneymanagerex/moneymanagerex/releases",
       "releases": [
         {
@@ -14123,7 +14130,7 @@
     },
     "skrooge": {
       "name": "Skrooge",
-      "lastFetch": "2026-11-28T15:44:47.183Z",
+      "lastFetch": "2026-11-29T15:45:32.882Z",
       "sourceUrl": "https://invent.kde.org/api/v4/projects/office%2Fskrooge/releases",
       "releases": [
         {
@@ -14172,7 +14179,7 @@
     },
     "sparrow-wallet": {
       "name": "Sparrow Wallet",
-      "lastFetch": "2026-11-28T15:44:47.960Z",
+      "lastFetch": "2026-11-29T15:45:33.672Z",
       "sourceUrl": "https://api.github.com/repos/sparrowwallet/sparrow/releases",
       "releases": [
         {
@@ -14319,7 +14326,7 @@
     },
     "specter-desktop": {
       "name": "Specter Desktop",
-      "lastFetch": "2026-11-28T15:44:48.847Z",
+      "lastFetch": "2026-11-29T15:45:34.525Z",
       "sourceUrl": "https://api.github.com/repos/cryptoadvance/specter-desktop/releases",
       "releases": [
         {
@@ -14466,7 +14473,7 @@
     },
     "zcash": {
       "name": "Zcash",
-      "lastFetch": "2026-11-28T15:44:49.264Z",
+      "lastFetch": "2026-11-29T15:45:34.982Z",
       "sourceUrl": "https://api.github.com/repos/zcash/zcash/releases",
       "releases": [
         {
@@ -14613,7 +14620,7 @@
     },
     "blender": {
       "name": "Blender",
-      "lastFetch": "2026-11-28T15:44:59.792Z",
+      "lastFetch": "2026-11-29T15:45:46.705Z",
       "sourceUrl": "https://www.blender.org/feed/",
       "releases": [
         {
@@ -14753,7 +14760,7 @@
     },
     "darktable": {
       "name": "darktable",
-      "lastFetch": "2026-11-28T15:45:00.657Z",
+      "lastFetch": "2026-11-29T15:45:47.388Z",
       "sourceUrl": "https://api.github.com/repos/darktable-org/darktable/releases",
       "releases": [
         {
@@ -14900,7 +14907,7 @@
     },
     "flameshot": {
       "name": "Flameshot",
-      "lastFetch": "2026-11-28T15:45:01.316Z",
+      "lastFetch": "2026-11-29T15:45:47.931Z",
       "sourceUrl": "https://api.github.com/repos/flameshot-org/flameshot/releases",
       "releases": [
         {
@@ -15047,7 +15054,7 @@
     },
     "gimp": {
       "name": "GIMP",
-      "lastFetch": "2026-11-28T15:45:02.288Z",
+      "lastFetch": "2026-11-29T15:45:48.812Z",
       "sourceUrl": "https://gitlab.gnome.org/api/v4/projects/GNOME%2Fgimp/releases",
       "releases": [
         {
@@ -15194,7 +15201,7 @@
     },
     "gpick": {
       "name": "GPick",
-      "lastFetch": "2026-11-28T15:45:02.554Z",
+      "lastFetch": "2026-11-29T15:45:49.029Z",
       "sourceUrl": "https://api.github.com/repos/thezbyg/gpick/releases",
       "releases": [
         {
@@ -15215,7 +15222,7 @@
     },
     "inkscape": {
       "name": "Inkscape",
-      "lastFetch": "2026-11-28T15:45:03.119Z",
+      "lastFetch": "2026-11-29T15:45:49.306Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/inkscape%2Finkscape/releases",
       "releases": [
         {
@@ -15326,7 +15333,7 @@
     },
     "ksnip": {
       "name": "ksnip",
-      "lastFetch": "2026-11-28T15:45:03.961Z",
+      "lastFetch": "2026-11-29T15:45:50.219Z",
       "sourceUrl": "https://api.github.com/repos/ksnip/ksnip/releases",
       "releases": [
         {
@@ -15473,7 +15480,7 @@
     },
     "makehuman": {
       "name": "MakeHuman",
-      "lastFetch": "2026-11-28T15:45:04.213Z",
+      "lastFetch": "2026-11-29T15:45:50.431Z",
       "sourceUrl": "https://api.github.com/repos/makehumancommunity/makehuman/releases",
       "releases": [
         {
@@ -15494,7 +15501,7 @@
     },
     "mypaint": {
       "name": "MyPaint",
-      "lastFetch": "2026-11-28T15:45:04.622Z",
+      "lastFetch": "2026-11-29T15:45:50.877Z",
       "sourceUrl": "https://api.github.com/repos/mypaint/mypaint/releases",
       "releases": [
         {
@@ -15641,7 +15648,7 @@
     },
     "nomacs": {
       "name": "nomacs",
-      "lastFetch": "2026-11-28T15:45:05.016Z",
+      "lastFetch": "2026-11-29T15:45:51.183Z",
       "sourceUrl": "https://api.github.com/repos/nomacs/nomacs/releases",
       "releases": [
         {
@@ -15788,7 +15795,7 @@
     },
     "opentoonz": {
       "name": "OpenToonz",
-      "lastFetch": "2026-11-28T15:45:05.328Z",
+      "lastFetch": "2026-11-29T15:45:51.456Z",
       "sourceUrl": "https://api.github.com/repos/opentoonz/opentoonz/releases",
       "releases": [
         {
@@ -15935,7 +15942,7 @@
     },
     "pencil2d": {
       "name": "Pencil2D",
-      "lastFetch": "2026-11-28T15:45:05.711Z",
+      "lastFetch": "2026-11-29T15:45:51.787Z",
       "sourceUrl": "https://api.github.com/repos/pencil2d/pencil/releases",
       "releases": [
         {
@@ -16019,7 +16026,7 @@
     },
     "penpot": {
       "name": "Penpot",
-      "lastFetch": "2026-11-28T15:45:06.300Z",
+      "lastFetch": "2026-11-29T15:45:52.184Z",
       "sourceUrl": "https://api.github.com/repos/penpot/penpot/releases",
       "releases": [
         {
@@ -16166,7 +16173,7 @@
     },
     "photoflare": {
       "name": "PhotoFlare",
-      "lastFetch": "2026-11-28T15:45:06.678Z",
+      "lastFetch": "2026-11-29T15:45:52.502Z",
       "sourceUrl": "https://api.github.com/repos/PhotoFlare/photoflare/releases",
       "releases": [
         {
@@ -16313,7 +16320,7 @@
     },
     "pinta": {
       "name": "Pinta",
-      "lastFetch": "2026-11-28T15:45:07.023Z",
+      "lastFetch": "2026-11-29T15:45:52.869Z",
       "sourceUrl": "https://api.github.com/repos/PintaProject/Pinta/releases",
       "releases": [
         {
@@ -16453,7 +16460,7 @@
     },
     "qview": {
       "name": "qView",
-      "lastFetch": "2026-11-28T15:45:07.373Z",
+      "lastFetch": "2026-11-29T15:45:53.177Z",
       "sourceUrl": "https://api.github.com/repos/jurplel/qView/releases",
       "releases": [
         {
@@ -16523,7 +16530,7 @@
     },
     "rawtherapee": {
       "name": "RawTherapee",
-      "lastFetch": "2026-11-28T15:45:08.049Z",
+      "lastFetch": "2026-11-29T15:45:53.789Z",
       "sourceUrl": "https://api.github.com/repos/Beep6581/RawTherapee/releases",
       "releases": [
         {
@@ -16662,7 +16669,7 @@
     },
     "synfig": {
       "name": "Synfig Studio",
-      "lastFetch": "2026-11-28T15:45:08.702Z",
+      "lastFetch": "2026-11-29T15:45:54.391Z",
       "sourceUrl": "https://api.github.com/repos/synfig/synfig/releases",
       "releases": [
         {
@@ -16809,7 +16816,7 @@
     },
     "aria2": {
       "name": "aria2",
-      "lastFetch": "2026-11-28T15:45:09.107Z",
+      "lastFetch": "2026-11-29T15:45:54.686Z",
       "sourceUrl": "https://api.github.com/repos/aria2/aria2/releases",
       "releases": [
         {
@@ -16956,7 +16963,7 @@
     },
     "firefox": {
       "name": "Firefox",
-      "lastFetch": "2026-11-28T15:45:09.436Z",
+      "lastFetch": "2026-11-29T15:45:55.102Z",
       "sourceUrl": "https://product-details.mozilla.org/1.0/firefox.json",
       "releases": [
         {
@@ -17103,7 +17110,7 @@
     },
     "fluent-reader": {
       "name": "Fluent Reader",
-      "lastFetch": "2026-11-28T15:45:10.251Z",
+      "lastFetch": "2026-11-29T15:45:55.552Z",
       "sourceUrl": "https://api.github.com/repos/yang991178/fluent-reader/releases",
       "releases": [
         {
@@ -17256,7 +17263,7 @@
     },
     "freshrss": {
       "name": "FreshRSS",
-      "lastFetch": "2026-11-28T15:45:11.959Z",
+      "lastFetch": "2026-11-29T15:45:57.069Z",
       "sourceUrl": "https://api.github.com/repos/FreshRSS/FreshRSS/releases",
       "releases": [
         {
@@ -17403,7 +17410,7 @@
     },
     "gallery-dl": {
       "name": "gallery-dl",
-      "lastFetch": "2026-11-28T15:45:12.765Z",
+      "lastFetch": "2026-11-29T15:45:57.794Z",
       "sourceUrl": "https://api.github.com/repos/mikf/gallery-dl/releases",
       "releases": [
         {
@@ -17550,7 +17557,7 @@
     },
     "hexchat": {
       "name": "Hexchat",
-      "lastFetch": "2026-11-28T15:45:13.052Z",
+      "lastFetch": "2026-11-29T15:45:58.036Z",
       "sourceUrl": "https://api.github.com/repos/hexchat/hexchat/releases",
       "releases": [
         {
@@ -17662,7 +17669,7 @@
     },
     "invidious": {
       "name": "Invidious",
-      "lastFetch": "2026-11-28T15:45:13.385Z",
+      "lastFetch": "2026-11-29T15:45:58.313Z",
       "sourceUrl": "https://api.github.com/repos/iv-org/invidious/releases",
       "releases": [
         {
@@ -17809,7 +17816,7 @@
     },
     "min-browser": {
       "name": "Min Browser",
-      "lastFetch": "2026-11-28T15:45:14.187Z",
+      "lastFetch": "2026-11-29T15:45:58.913Z",
       "sourceUrl": "https://api.github.com/repos/minbrowser/min/releases",
       "releases": [
         {
@@ -17956,7 +17963,7 @@
     },
     "miniflux": {
       "name": "Miniflux",
-      "lastFetch": "2026-11-28T15:45:15.042Z",
+      "lastFetch": "2026-11-29T15:45:59.732Z",
       "sourceUrl": "https://api.github.com/repos/miniflux/v2/releases",
       "releases": [
         {
@@ -18103,7 +18110,7 @@
     },
     "newpipe": {
       "name": "NewPipe",
-      "lastFetch": "2026-11-28T15:45:15.521Z",
+      "lastFetch": "2026-11-29T15:46:00.122Z",
       "sourceUrl": "https://api.github.com/repos/TeamNewPipe/NewPipe/releases",
       "releases": [
         {
@@ -18250,7 +18257,7 @@
     },
     "nyxt": {
       "name": "Nyxt",
-      "lastFetch": "2026-11-28T15:45:16.010Z",
+      "lastFetch": "2026-11-29T15:46:00.558Z",
       "sourceUrl": "https://api.github.com/repos/atlas-engineer/nyxt/releases",
       "releases": [
         {
@@ -18397,7 +18404,7 @@
     },
     "qbittorrent": {
       "name": "qBittorrent",
-      "lastFetch": "2026-11-28T15:45:16.345Z",
+      "lastFetch": "2026-11-29T15:46:00.850Z",
       "sourceUrl": "https://api.github.com/repos/qbittorrent/qBittorrent/releases",
       "releases": [
         {
@@ -18453,7 +18460,7 @@
     },
     "qutebrowser": {
       "name": "qutebrowser",
-      "lastFetch": "2026-11-28T15:45:17.240Z",
+      "lastFetch": "2026-11-29T15:46:01.556Z",
       "sourceUrl": "https://api.github.com/repos/qutebrowser/qutebrowser/releases",
       "releases": [
         {
@@ -18600,7 +18607,7 @@
     },
     "rss-guard": {
       "name": "RSS Guard",
-      "lastFetch": "2026-11-28T15:45:18.472Z",
+      "lastFetch": "2026-11-29T15:46:02.695Z",
       "sourceUrl": "https://api.github.com/repos/martinrotter/rssguard/releases",
       "releases": [
         {
@@ -18747,7 +18754,7 @@
     },
     "thunderbird-android": {
       "name": "Thunderbird for Android",
-      "lastFetch": "2026-11-28T15:45:18.975Z",
+      "lastFetch": "2026-11-29T15:46:03.127Z",
       "sourceUrl": "https://api.github.com/repos/thunderbird/thunderbird-android/releases",
       "releases": [
         {
@@ -18894,7 +18901,7 @@
     },
     "transmission": {
       "name": "Transmission",
-      "lastFetch": "2026-11-28T15:45:19.496Z",
+      "lastFetch": "2026-11-29T15:46:03.528Z",
       "sourceUrl": "https://api.github.com/repos/transmission/transmission/releases",
       "releases": [
         {
@@ -19041,7 +19048,7 @@
     },
     "tusky": {
       "name": "Tusky",
-      "lastFetch": "2026-11-28T15:45:19.980Z",
+      "lastFetch": "2026-11-29T15:46:03.907Z",
       "sourceUrl": "https://api.github.com/repos/tuskyapp/Tusky/releases",
       "releases": [
         {
@@ -19188,7 +19195,7 @@
     },
     "weechat": {
       "name": "WeeChat",
-      "lastFetch": "2026-11-28T15:45:20.424Z",
+      "lastFetch": "2026-11-29T15:46:04.282Z",
       "sourceUrl": "https://api.github.com/repos/weechat/weechat/releases",
       "releases": [
         {
@@ -19335,7 +19342,7 @@
     },
     "yt-dlp": {
       "name": "yt-dlp",
-      "lastFetch": "2026-11-28T15:45:21.659Z",
+      "lastFetch": "2026-11-29T15:46:05.648Z",
       "sourceUrl": "https://api.github.com/repos/yt-dlp/yt-dlp/releases",
       "releases": [
         {
@@ -19482,7 +19489,7 @@
     },
     "anki": {
       "name": "Anki",
-      "lastFetch": "2026-11-28T15:45:22.532Z",
+      "lastFetch": "2026-11-29T15:46:06.363Z",
       "sourceUrl": "https://api.github.com/repos/ankitects/anki/releases",
       "releases": [
         {
@@ -19641,7 +19648,7 @@
     },
     "celestia": {
       "name": "Celestia",
-      "lastFetch": "2026-11-28T15:45:24.134Z",
+      "lastFetch": "2026-11-29T15:46:07.715Z",
       "sourceUrl": "https://api.github.com/repos/CelestiaProject/Celestia/releases",
       "releases": [
         {
@@ -19689,7 +19696,7 @@
     },
     "dosbox-staging": {
       "name": "DOSBox Staging",
-      "lastFetch": "2026-11-28T15:45:24.731Z",
+      "lastFetch": "2026-11-29T15:46:08.208Z",
       "sourceUrl": "https://api.github.com/repos/dosbox-staging/dosbox-staging/releases",
       "releases": [
         {
@@ -19836,7 +19843,7 @@
     },
     "freenet": {
       "name": "Freenet",
-      "lastFetch": "2026-11-28T15:45:25.632Z",
+      "lastFetch": "2026-11-29T15:46:09.016Z",
       "sourceUrl": "https://api.github.com/repos/freenet/fred/releases",
       "releases": [
         {
@@ -19983,7 +19990,7 @@
     },
     "freeplane": {
       "name": "Freeplane",
-      "lastFetch": "2026-11-28T15:45:26.266Z",
+      "lastFetch": "2026-11-29T15:46:09.671Z",
       "sourceUrl": "https://api.github.com/repos/freeplane/freeplane/releases",
       "releases": [
         {
@@ -20074,7 +20081,7 @@
     },
     "ipfs-kubo": {
       "name": "IPFS (Kubo)",
-      "lastFetch": "2026-11-28T15:45:28.932Z",
+      "lastFetch": "2026-11-29T15:46:12.402Z",
       "sourceUrl": "https://api.github.com/repos/ipfs/kubo/releases",
       "releases": [
         {
@@ -20221,7 +20228,7 @@
     },
     "mame": {
       "name": "MAME",
-      "lastFetch": "2026-11-28T15:45:29.529Z",
+      "lastFetch": "2026-11-29T15:46:13.015Z",
       "sourceUrl": "https://api.github.com/repos/mamedev/mame/releases",
       "releases": [
         {
@@ -20368,7 +20375,7 @@
     },
     "manyverse": {
       "name": "Manyverse",
-      "lastFetch": "2026-11-28T15:45:29.984Z",
+      "lastFetch": "2026-11-29T15:46:13.476Z",
       "sourceUrl": "https://api.github.com/repos/staltz/manyverse/releases",
       "releases": [
         {
@@ -20515,7 +20522,7 @@
     },
     "mgba": {
       "name": "mGBA",
-      "lastFetch": "2026-11-28T15:45:30.535Z",
+      "lastFetch": "2026-11-29T15:46:13.878Z",
       "sourceUrl": "https://api.github.com/repos/mgba-emu/mgba/releases",
       "releases": [
         {
@@ -20662,7 +20669,7 @@
     },
     "openmw": {
       "name": "OpenMW",
-      "lastFetch": "2026-11-28T15:45:31.004Z",
+      "lastFetch": "2026-11-29T15:46:14.400Z",
       "sourceUrl": "https://api.github.com/repos/OpenMW/openmw/releases",
       "releases": [
         {
@@ -20809,7 +20816,7 @@
     },
     "openra": {
       "name": "OpenRA",
-      "lastFetch": "2026-11-28T15:45:31.661Z",
+      "lastFetch": "2026-11-29T15:46:15.236Z",
       "sourceUrl": "https://api.github.com/repos/OpenRA/OpenRA/releases",
       "releases": [
         {
@@ -20956,7 +20963,7 @@
     },
     "openttd": {
       "name": "OpenTTD",
-      "lastFetch": "2026-11-28T15:45:31.997Z",
+      "lastFetch": "2026-11-29T15:46:15.608Z",
       "sourceUrl": "https://api.github.com/repos/OpenTTD/OpenTTD/releases",
       "releases": [
         {
@@ -21109,7 +21116,7 @@
     },
     "ppsspp": {
       "name": "PPSSPP",
-      "lastFetch": "2026-11-28T15:45:33.115Z",
+      "lastFetch": "2026-11-29T15:46:17.235Z",
       "sourceUrl": "https://api.github.com/repos/hrydgard/ppsspp/releases",
       "releases": [
         {
@@ -21256,7 +21263,7 @@
     },
     "scummvm": {
       "name": "ScummVM",
-      "lastFetch": "2026-11-28T15:45:33.496Z",
+      "lastFetch": "2026-11-29T15:46:17.603Z",
       "sourceUrl": "https://api.github.com/repos/scummvm/scummvm/releases",
       "releases": [
         {
@@ -21368,7 +21375,7 @@
     },
     "stellarium": {
       "name": "Stellarium",
-      "lastFetch": "2026-11-28T15:45:34.287Z",
+      "lastFetch": "2026-11-29T15:46:18.559Z",
       "sourceUrl": "https://api.github.com/repos/Stellarium/stellarium/releases",
       "releases": [
         {
@@ -21515,7 +21522,7 @@
     },
     "supertuxkart": {
       "name": "SuperTuxKart",
-      "lastFetch": "2026-11-28T15:45:34.792Z",
+      "lastFetch": "2026-11-29T15:46:19.027Z",
       "sourceUrl": "https://api.github.com/repos/supertuxkart/stk-code/releases",
       "releases": [
         {
@@ -21578,7 +21585,7 @@
     },
     "adaway": {
       "name": "AdAway",
-      "lastFetch": "2026-11-28T15:45:35.131Z",
+      "lastFetch": "2026-11-29T15:46:19.336Z",
       "sourceUrl": "https://api.github.com/repos/AdAway/AdAway/releases",
       "releases": [
         {
@@ -21725,7 +21732,7 @@
     },
     "aniyomi": {
       "name": "Aniyomi",
-      "lastFetch": "2026-11-28T15:45:35.830Z",
+      "lastFetch": "2026-11-29T15:46:19.906Z",
       "sourceUrl": "https://api.github.com/repos/jmir1/aniyomi/releases",
       "releases": [
         {
@@ -21872,7 +21879,7 @@
     },
     "ankidroid": {
       "name": "AnkiDroid",
-      "lastFetch": "2026-11-28T15:45:36.520Z",
+      "lastFetch": "2026-11-29T15:46:20.603Z",
       "sourceUrl": "https://api.github.com/repos/ankidroid/Anki-Android/releases",
       "releases": [
         {
@@ -21991,7 +21998,7 @@
     },
     "antennapod": {
       "name": "AntennaPod",
-      "lastFetch": "2026-11-28T15:45:36.811Z",
+      "lastFetch": "2026-11-29T15:46:20.906Z",
       "sourceUrl": "https://api.github.com/repos/AntennaPod/AntennaPod/releases",
       "releases": [
         {
@@ -22138,7 +22145,7 @@
     },
     "audiobookshelf": {
       "name": "Audiobookshelf",
-      "lastFetch": "2026-11-28T15:45:37.189Z",
+      "lastFetch": "2026-11-29T15:46:21.229Z",
       "sourceUrl": "https://api.github.com/repos/advplyr/audiobookshelf/releases",
       "releases": [
         {
@@ -22285,7 +22292,7 @@
     },
     "blokada": {
       "name": "Blokada",
-      "lastFetch": "2026-11-28T15:45:37.437Z",
+      "lastFetch": "2026-11-29T15:46:21.464Z",
       "sourceUrl": "https://api.github.com/repos/blokadaorg/blokada/releases",
       "releases": [
         {
@@ -22313,7 +22320,7 @@
     },
     "davx5": {
       "name": "DAVx5",
-      "lastFetch": "2026-11-28T15:45:37.913Z",
+      "lastFetch": "2026-11-29T15:46:21.916Z",
       "sourceUrl": "https://api.github.com/repos/bitfireAT/davx5-ose/releases",
       "releases": [
         {
@@ -22460,7 +22467,7 @@
     },
     "f-droid": {
       "name": "F-Droid",
-      "lastFetch": "2026-11-28T15:45:38.293Z",
+      "lastFetch": "2026-11-29T15:46:22.136Z",
       "sourceUrl": "https://gitlab.com/api/v4/projects/fdroid%2Ffdroidclient/releases",
       "releases": [
         {
@@ -22509,7 +22516,7 @@
     },
     "kiss-launcher": {
       "name": "KISS Launcher",
-      "lastFetch": "2026-11-28T15:45:38.622Z",
+      "lastFetch": "2026-11-29T15:46:22.510Z",
       "sourceUrl": "https://api.github.com/repos/Neamar/KISS/releases",
       "releases": [
         {
@@ -22656,7 +22663,7 @@
     },
     "libre-tube": {
       "name": "LibreTube",
-      "lastFetch": "2026-11-28T15:45:39.144Z",
+      "lastFetch": "2026-11-29T15:46:23.103Z",
       "sourceUrl": "https://api.github.com/repos/libre-tube/LibreTube/releases",
       "releases": [
         {
@@ -22803,7 +22810,7 @@
     },
     "loop-habit-tracker": {
       "name": "Loop Habit Tracker",
-      "lastFetch": "2026-11-28T15:45:39.538Z",
+      "lastFetch": "2026-11-29T15:46:23.389Z",
       "sourceUrl": "https://api.github.com/repos/iSoron/uhabits/releases",
       "releases": [
         {
@@ -22950,7 +22957,7 @@
     },
     "markor": {
       "name": "Markor",
-      "lastFetch": "2026-11-28T15:45:39.924Z",
+      "lastFetch": "2026-11-29T15:46:23.760Z",
       "sourceUrl": "https://api.github.com/repos/gsantner/markor/releases",
       "releases": [
         {
@@ -23097,7 +23104,7 @@
     },
     "netguard": {
       "name": "NetGuard",
-      "lastFetch": "2026-11-28T15:45:40.204Z",
+      "lastFetch": "2026-11-29T15:46:24.065Z",
       "sourceUrl": "https://api.github.com/repos/M66B/NetGuard/releases",
       "releases": [
         {
@@ -23244,7 +23251,7 @@
     },
     "opentracks": {
       "name": "OpenTracks",
-      "lastFetch": "2026-11-28T15:45:40.567Z",
+      "lastFetch": "2026-11-29T15:46:24.411Z",
       "sourceUrl": "https://api.github.com/repos/OpenTracksApp/OpenTracks/releases",
       "releases": [
         {
@@ -23391,7 +23398,7 @@
     },
     "orbot": {
       "name": "Orbot",
-      "lastFetch": "2026-11-28T15:45:41.431Z",
+      "lastFetch": "2026-11-29T15:46:25.108Z",
       "sourceUrl": "https://api.github.com/repos/guardianproject/orbot/releases",
       "releases": [
         {
@@ -23538,7 +23545,7 @@
     },
     "organic-maps": {
       "name": "Organic Maps",
-      "lastFetch": "2026-11-28T15:45:42.089Z",
+      "lastFetch": "2026-11-29T15:46:25.710Z",
       "sourceUrl": "https://api.github.com/repos/organicmaps/organicmaps/releases",
       "releases": [
         {
@@ -23685,7 +23692,7 @@
     },
     "orgzly": {
       "name": "Orgzly",
-      "lastFetch": "2026-11-28T15:45:42.536Z",
+      "lastFetch": "2026-11-29T15:46:26.142Z",
       "sourceUrl": "https://api.github.com/repos/orgzly/orgzly-android/releases",
       "releases": [
         {
@@ -23832,7 +23839,7 @@
     },
     "seal": {
       "name": "Seal",
-      "lastFetch": "2026-11-28T15:45:42.992Z",
+      "lastFetch": "2026-11-29T15:46:26.509Z",
       "sourceUrl": "https://api.github.com/repos/JunkFood02/Seal/releases",
       "releases": [
         {
@@ -23979,7 +23986,7 @@
     },
     "shelter": {
       "name": "Shelter",
-      "lastFetch": "2026-11-28T15:45:43.203Z",
+      "lastFetch": "2026-11-29T15:46:26.712Z",
       "sourceUrl": "https://api.github.com/repos/PeterCxy/Shelter/releases",
       "releases": [
         {
@@ -23993,7 +24000,7 @@
     },
     "spotube": {
       "name": "Spotube",
-      "lastFetch": "2026-11-28T15:45:44.005Z",
+      "lastFetch": "2026-11-29T15:46:27.447Z",
       "sourceUrl": "https://api.github.com/repos/KRTirtho/spotube/releases",
       "releases": [
         {
@@ -24140,7 +24147,7 @@
     },
     "bookstack": {
       "name": "BookStack",
-      "lastFetch": "2026-11-28T15:45:45.214Z",
+      "lastFetch": "2026-11-29T15:46:28.332Z",
       "sourceUrl": "https://codeberg.org/api/v1/repos/BookStack/BookStack/releases",
       "releases": [
         {
@@ -24287,7 +24294,7 @@
     },
     "calibre": {
       "name": "calibre",
-      "lastFetch": "2026-11-28T15:45:45.557Z",
+      "lastFetch": "2026-11-29T15:46:28.668Z",
       "sourceUrl": "https://api.github.com/repos/kovidgoyal/calibre/releases",
       "releases": [
         {
@@ -24434,7 +24441,7 @@
     },
     "cherrytree": {
       "name": "CherryTree",
-      "lastFetch": "2026-11-28T15:45:46.056Z",
+      "lastFetch": "2026-11-29T15:46:29.102Z",
       "sourceUrl": "https://api.github.com/repos/giuspen/cherrytree/releases",
       "releases": [
         {
@@ -24581,7 +24588,7 @@
     },
     "etherpad": {
       "name": "Etherpad",
-      "lastFetch": "2026-11-28T15:45:46.793Z",
+      "lastFetch": "2026-11-29T15:46:29.778Z",
       "sourceUrl": "https://api.github.com/repos/ether/etherpad-lite/releases",
       "releases": [
         {
@@ -24728,7 +24735,7 @@
     },
     "ghost": {
       "name": "Ghost",
-      "lastFetch": "2026-11-28T15:45:47.212Z",
+      "lastFetch": "2026-11-29T15:46:30.122Z",
       "sourceUrl": "https://api.github.com/repos/TryGhost/Ghost/releases",
       "releases": [
         {
@@ -24875,7 +24882,7 @@
     },
     "hedgedoc": {
       "name": "HedgeDoc",
-      "lastFetch": "2026-11-28T15:45:47.508Z",
+      "lastFetch": "2026-11-29T15:46:30.430Z",
       "sourceUrl": "https://api.github.com/repos/hedgedoc/hedgedoc/releases",
       "releases": [
         {
@@ -25022,7 +25029,7 @@
     },
     "jabref": {
       "name": "JabRef",
-      "lastFetch": "2026-11-28T15:45:48.019Z",
+      "lastFetch": "2026-11-29T15:46:30.931Z",
       "sourceUrl": "https://api.github.com/repos/JabRef/jabref/releases",
       "releases": [
         {
@@ -25169,7 +25176,7 @@
     },
     "joplin": {
       "name": "Joplin",
-      "lastFetch": "2026-11-28T15:45:48.991Z",
+      "lastFetch": "2026-11-29T15:46:32.018Z",
       "sourceUrl": "https://api.github.com/repos/laurent22/joplin/releases",
       "releases": [
         {
@@ -25316,7 +25323,7 @@
     },
     "libreoffice": {
       "name": "LibreOffice",
-      "lastFetch": "2026-11-28T15:45:49.802Z",
+      "lastFetch": "2026-11-29T15:46:32.981Z",
       "sourceUrl": "https://download.documentfoundation.org/libreoffice/stable/",
       "releases": [
         {
@@ -25351,7 +25358,7 @@
     },
     "logseq": {
       "name": "Logseq",
-      "lastFetch": "2026-11-28T15:45:51.035Z",
+      "lastFetch": "2026-11-29T15:46:34.107Z",
       "sourceUrl": "https://api.github.com/repos/logseq/logseq/releases",
       "releases": [
         {
@@ -25498,7 +25505,7 @@
     },
     "marktext": {
       "name": "MarkText",
-      "lastFetch": "2026-11-28T15:45:52.036Z",
+      "lastFetch": "2026-11-29T15:46:34.909Z",
       "sourceUrl": "https://api.github.com/repos/marktext/marktext/releases",
       "releases": [
         {
@@ -25651,7 +25658,7 @@
     },
     "pandoc": {
       "name": "pandoc",
-      "lastFetch": "2026-11-28T15:45:53.472Z",
+      "lastFetch": "2026-11-29T15:46:35.981Z",
       "sourceUrl": "https://api.github.com/repos/jgm/pandoc/releases",
       "releases": [
         {
@@ -25798,7 +25805,7 @@
     },
     "pdfarranger": {
       "name": "PDF Arranger",
-      "lastFetch": "2026-11-28T15:45:53.834Z",
+      "lastFetch": "2026-11-29T15:46:36.283Z",
       "sourceUrl": "https://api.github.com/repos/pdfarranger/pdfarranger/releases",
       "releases": [
         {
@@ -25945,7 +25952,7 @@
     },
     "pdfsam": {
       "name": "PDFsam",
-      "lastFetch": "2026-11-28T15:45:54.612Z",
+      "lastFetch": "2026-11-29T15:46:37.029Z",
       "sourceUrl": "https://api.github.com/repos/torakiki/pdfsam/releases",
       "releases": [
         {
@@ -26092,7 +26099,7 @@
     },
     "simplenote": {
       "name": "Simplenote",
-      "lastFetch": "2026-11-28T15:45:56.032Z",
+      "lastFetch": "2026-11-29T15:46:38.579Z",
       "sourceUrl": "https://api.github.com/repos/Automattic/simplenote-electron/releases",
       "releases": [
         {
@@ -26239,7 +26246,7 @@
     },
     "stirling-pdf": {
       "name": "Stirling-PDF",
-      "lastFetch": "2026-11-28T15:45:57.036Z",
+      "lastFetch": "2026-11-29T15:46:39.464Z",
       "sourceUrl": "https://api.github.com/repos/Stirling-Tools/Stirling-PDF/releases",
       "releases": [
         {
@@ -26386,9 +26393,16 @@
     },
     "trilium": {
       "name": "Trilium Notes",
-      "lastFetch": "2026-11-28T15:45:58.216Z",
+      "lastFetch": "2026-11-29T15:46:40.484Z",
       "sourceUrl": "https://api.github.com/repos/zadam/trilium/releases",
       "releases": [
+        {
+          "version": "v0.108.0",
+          "name": "v0.108.0",
+          "releaseDate": "2026-11-29T08:58:54Z",
+          "releaseUrl": "https://github.com/TriliumNext/Trilium/releases/tag/v0.108.0",
+          "releaseNotes": "# v0.108.0\n> [!NOTE]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\nTrilium can now be written in by hand. Handwriting notes, in beta, take a pen on a tablet or a drawing tablet, on ruled, grid or dotted paper, and can hold photos and PDFs to write over. OneNote pages with ink, RNote and Xournal++ documents are imported as handwriting notes.\n\nTablets get a new layout, with the note tree docked beside the note, the desktop's tabs and the right sidebar.\n\nLinks can now point at a heading or an anchor instead of a whole note, in text and Markdown notes as well as in PDF, EPUB, Word and OpenDocument files. The Outline tab lists the headings of those files too, with a filter and a way to copy a reference to any of them. Text notes gain collapsible headings, aside blocks and a scrollbar that marks search results and colored text.\n\nVim users can now bring their habits to text notes, with a Vim mode that understands paragraphs, lists, tables and embedded content. Trilium also starts noticeably faster, on desktop and on phones.\n\nAndroid gets its first stable release, with its APK on the GitHub release. It syncs with a server of the same version and installs beside the nightly build, so moving from the nightly means syncing again or restoring a backup.\n\n## 💡 Key highlights\n\n### Handwriting notes (beta)\n\n<figure class=\"image image-style-align-center\"><img style=\"aspect-ratio:2304/1440;\" src=\"https://raw.githubusercontent.com/TriliumNext/Trilium/refs/tags/v0.108.0/docs/Release%20Notes/Release%20Notes/v0.108.0_handwriting.webp\" width=\"2304\" height=\"1440\"></figure>\n\nThe new [Handwriting](https://docs.triliumnotes.org/user-guide/note-types/handwriting) note type is made for writing by hand with a pen, on a tablet or a drawing tablet. It stays responsive in notes holding a great deal of ink. It is in beta.\n\n*   Write on pages of ruled, grid or dotted paper, or on a canvas without bounds, with a pressure-sensitive pen, a highlighter and an eraser.\n*   Fingers pan and zoom while the pen writes, and a palm resting on the screen is ignored.\n*   Draw a line, a rectangle, a triangle, a circle or an arrow and hold the pen still at the end, and it becomes a clean shape.\n*   Add a photo or a screenshot, such as the exercise being worked on, and write over it.\n*   Add a PDF, such as the slides of a lecture, and write over its pages. A PDF note or attachment already in Trilium has _Annotate by hand_ in its menu.\n*   Drag a note from the note tree onto the paper to show it in a box.\n*   Collections and text notes show a picture of the note's first page.\n*   A Canvas note used for writing by hand can be converted into a handwriting note, which keeps its freehand strokes, its text, its images and its shapes.\n*   Documents of RNote (`.rnote`) and Xournal++ (`.xopp`), on their own or in a ZIP archive, are imported as handwriting notes, with their pen strokes, images and typed text.\n\n### Collapsible headings\n\nA heading in a text note can now be collapsed to hide the content under it, up to the next heading of the same or a higher level, which makes a long note easier to work through one section at a time. Click the arrow at the end of the heading, or press <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Enter</kbd> with the cursor in it.\n\nThe collapsed state is saved with the note, and dragging a collapsed heading moves its section with it. Search in note, the table of contents and links to a heading still find the hidden content. See [Collapsible headings](https://docs.triliumnotes.org/user-guide/note-types/text/collapsible-headings) for the details.\n\n### Vim mode in text notes\n\nCode notes have had Vim key bindings for years, but text notes, where most of the writing in Trilium happens, had none. For anyone used to Vim, every text note meant putting that habit aside and going back to the mouse and the arrow keys. Vim users have asked for this since 2021, and now the time has finally come to make it real: text notes have a Vim mode of their own. It runs on the same Vim engine as code notes, so the commands work as they do there, and it understands the structure of rich text: a paragraph, a heading, a list item, a table cell and a line of code are each a line; an image, a diagram or an included note is one line that `j` and `k` stop on and `dd` deletes; and yanked text keeps its bold, links and colors when it is put back. Insert mode is the editor as it was, with its formatting shortcuts, slash commands and Markdown autoformatting.\n\nMotions, operators, text objects, counts, repeating with `.`, registers, marks, macros, search and `:s` all work, inside included notes too. Trilium commands join them: `:w` saves the note, `:q` closes it, `gf` follows the link under the cursor, `za` folds a heading, list item or collapsible block, `:sort` sorts lines, `:ck` runs any editor command, and `\"+y` copies to the system clipboard with the formatting. The status bar shows the mode, the keys of a pending command and macro recording, and `:`, `/` and `?` open the command line in place of the breadcrumb. Zen mode keeps both.\n\nKey hints help while you learn and stay quiet otherwise. Normal and Visual mode show their keys in the status bar, and a pause in the middle of a command shows the keys that can follow it. The command line completes command names with `Tab`, the search prompt tells how the pattern is read, and `Alt+F1` or a click on the mode lists every key. `Esc` in Normal mode switches between the keys and the breadcrumb, and the Key hints option turns them off.\n\nTurn it on in Options → Text Notes → Features → Vim mode, on each device where you want it. The Vim badge in the status bar, or a `#vimMode` label, turns it on or off for a single note, and startup commands set up mappings such as `imap jk <Esc>`.\n\n### A faster start, on desktop and on phones\n\nTrilium now starts noticeably faster. It shows the launch bar, the tabs and the note tree first, and loads the rest only once you use it. This applies to phones too.\n\nThe difference is largest on slower devices. Simulating a slower device on a 20 Mbit/s connection, a note is ready to edit in 2.5 s instead of 5.2 s on desktop, and in 2.3 s instead of 4.8 s on a phone. On a fast computer, it is ready about 30% sooner.\n\n### Link directly to headings within notes\n\nWhen you create a link to a note, you can choose a heading so the link opens at that section. This works with text notes, Markdown, PDF, EPUB, ODT, and DOCX.\n\n### A layout made for tablets\n\nOn a tablet, in either orientation, the [mobile version](https://docs.triliumnotes.org/user-guide/setup/mobile-frontend) now lays the screen out like the desktop version:\n\n*   The note tree is docked beside the note. A button in the launch bar hides it, and its edge can be dragged to resize it.\n*   The tabs are in the desktop's tab bar, and the launch bar has the desktop's launchers.\n*   The right sidebar is available, in place of the phone's note panel.\n*   Dialogs are centered on the screen, with their list on the left.\n\n## 🚨 Breaking changes\n\n*   For theme developers: the `--background-material` CSS variable no longer has an effect. Trilium now chooses the Mica or vibrancy backdrop itself, from the layout, and applies it only to the Next themes and to custom themes based on them with `#appThemeBase`. The `setBackgroundMaterial()` and `setVibrancy()` methods of `window.electronApi.window` were removed.\n\n## 🐞 Bugfixes\n\n1.  Text editor: Clicking out of a link preview inside columns or tabs crashed the editor.\n2.  [0.108.0-rc1: Missing some texts for JavaScript notes](https://github.com/TriliumNext/Trilium/issues/12765) by @harrismalik\n3.  [The application freezes when opening the backend log.](https://github.com/TriliumNext/Trilium/issues/4175)\n4.  [Backlinks for block reference links miss context](https://github.com/TriliumNext/Trilium/issues/12843) by @tioannidis\n5.  [Attribute changes in the status bar popup are not saved (0.108.0-rc.1 regression)](https://github.com/TriliumNext/Trilium/issues/12862)\n\n<details>\n    <summary>Text editor (18)</summary>\n    <ol>\n        <li>Typing <code>/2</code> to <code>/4</code> in the slash command menu suggested the column layout before the heading of that level.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12552\">Opening a note whose included notes include further notes, such as a journal built from templates, could freeze Trilium, as every level of includes rendered in full.</a></li>\n        <li>With a larger interface font size, &quot;Heading 3&quot; in the heading dropdown was smaller than the other headings.</li>\n        <li>Typing <code>/page</code> in the slash command menu suggested creating a child note before the page break.</li>\n        <li>The rows of a table scrolling under its sticky header rows showed through the header's top and bottom borders, and at display scales such as 125% or 150% the header's column dividers were drawn twice.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/9549\">A Heading 1 in pasted text or in an existing note turned into a normal paragraph once the note was edited, and the table of contents listed it only in read-only mode.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/8280\">Dragging text from a note onto its title deleted the text instead of moving it, and crashed the editor in Firefox.</a></li>\n        <li>Link previews disappeared from copied content.</li>\n        <li>Dragging a link preview by its content dropped a plain link instead of moving the preview.</li>\n        <li>The Up and Down arrow keys skipped lines holding only a link preview.</li>\n        <li>A link to an included note that showed as a link did not scroll to it, in text notes and on shared pages.</li>\n        <li>A note whose only content was a referenced empty paragraph or horizontal line was saved empty.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/2703\">The note list opened by typing <code>@</code> stayed on screen after switching to another tab with the mouse.</a></li>\n        <li>In Firefox, selecting text by dragging past the edge of a note did not scroll the note.</li>\n        <li>In Firefox, selecting a link preview from right to left also selected the rest of the note.</li>\n        <li>On an iPad in Safari, the on-screen keyboard covered the formatting toolbar of a text note.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12740\">Typing `<code> </code>`<code> </code>` opened an extended code block with the backticks inside, a new block needed a click before it took typing, Enter never left the block, and Backspace did not turn an empty block back into a paragraph.</a> by @gongfpp</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12837\">With two text notes side by side, clicking the empty space below one of them placed the cursor at the end of the other one.</a> by @N1KHL</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Search (3)</summary>\n    <ol>\n        <li>Searching for an empty quoted phrase (<code>&quot;&quot;</code>) failed with an error, and a <code>!=</code> search that included the flat text of attributes returned notes whose content contained the excluded word.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12601\">Searching in Korean found the right notes but highlighted nothing in their titles and content, and Jump to showed no matched attribute.</a></li>\n        <li>The matched attributes on search result cards had no outline, so their shaded name ended in a corner with nothing around the value.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>General (9)</summary>\n    <ol>\n        <li>The consistency checks could hang while repairing a cycle in the note tree, and could not repair a note whose content was missing or empty, reporting it again on every run.</li>\n        <li>A Word document uploaded with a spreadsheet file type showed &quot;Empty spreadsheet.&quot; in its preview instead of its text.</li>\n        <li>An image was saved without compression when the worker process that would have compressed it had died while it was idle.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12555\">Uploading a PNG with leftover data after the end of the image, such as some edited Android screenshots, failed to compress it and reported an error.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/6643\">Keyboard shortcuts such as &lt;kbd&gt;Ctrl&lt;/kbd&gt;+&lt;kbd&gt;Alt&lt;/kbd&gt;+&lt;kbd&gt;2&lt;/kbd&gt; did not fire from the numpad, nor in Firefox on Windows on layouts where that key types a character with AltGr, such as German.</a></li>\n        <li>The backend log recorded a harmless &quot;ResizeObserver loop completed with undelivered notifications&quot; error, which read like a real problem.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12569\">Opening an office document too large to preview said its file format was not supported, and the backend log recorded the refusal as an error with a stack trace.</a></li>\n        <li>Saving a note could overwrite changes made to it elsewhere in the meantime.</li>\n        <li>A restored revision could show broken drawings and images, and kept the backlinks of the content it replaced.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Sync (2)</summary>\n    <ol>\n        <li>An option synced from another device for the first time was not picked up until the application restarted.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12622\">Setting up a desktop app through &quot;Connect a desktop app&quot; stayed on &quot;Setting up options&quot; after the sync finished, instead of opening the knowledge base.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Scripting (1)</summary>\n    <ol>\n        <li>A script note with an HTML note among its children failed to run.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Server (2)</summary>\n    <ol>\n        <li>With <code>TRILIUM_LOG_DIR</code> set to the root of a drive (<code>/</code> or <code>C:\\</code>), old log files were never deleted after the retention period.</li>\n        <li>The provided <code>docker-compose.yml</code> failed to start the container on hosts without <code>/etc/timezone</code>, such as Fedora, RHEL or Alpine.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>ETAPI (2)</summary>\n    <ol>\n        <li>Patching an image note through ETAPI with a <code>mime</code> that was not a string answered with a 500 error instead of a 400 validation error.</li>\n        <li>Requesting metrics in an unsupported <code>format</code> answered with a 500 error instead of a 400 that names the supported formats.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Import and export (8)</summary>\n    <ol>\n        <li>Importing from OneNote dropped a link, along with its text, when it followed another link to the same page.</li>\n        <li>A code note or code block whose text contained a fenced code block of its own was exported to Markdown with a fence that ended too early, so the content changed when imported back.</li>\n        <li>Importing a ZIP file broke included notes from outside the archive and changed text that matched the ID of an included note.</li>\n        <li>ZIP exports and imports turned links to a heading or a paragraph into links to the whole note.</li>\n        <li>Importing a ZIP file left the links and included notes of Markdown notes pointing at the original notes.</li>\n        <li>A ZIP export turned a link to an attachment of another note into a link to that note.</li>\n        <li>Links to a page or an annotation of a PDF opened only the PDF after a ZIP export and import.</li>\n        <li>Importing a ZIP export dropped relations to notes outside the archive, so the demo's Geo Map opened as a grid and an imported note lost its built-in template; with safe import off, relations to the database's own notes are now kept too.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>PDF (3)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12556\">PDFs that used CJK CMaps showed their Chinese, Japanese or Korean text blank, and CMYK images rendered with less accurate colors.</a></li>\n        <li><em>Copy reference</em> on a page or an annotation of a PDF could leave the clipboard unchanged in Safari.</li>\n        <li>After a PDF's content was replaced, the sidebar could keep the old document's pages, annotations, layers or attachments.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Interface (20)</summary>\n    <ol>\n        <li>Menus, buttons and other controls kept their default size when the interface font size was changed, and some balloons and tooltips grew twice as much.</li>\n        <li>The interface font size did not change the font list in the Fonts settings, the PDF sidebar, the help dialog, setting descriptions or the similar notes list.</li>\n        <li>At a large interface font size, the note tree's expand arrows and the path separators in the status bar sat below the text, the horizontal menu button filled its frame, and the Fonts dialog was cramped and drew its interface preview at the size twice over.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/8089\">On browsers older than late 2023 (such as Firefox 115 ESR), much of the interface was unstyled, and typing in a text note logged &quot;intersection is not a function&quot; errors.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11244\">A new note created while a canvas, code or other non-text note was open sometimes left its title unselected, and typing into it lagged behind.</a></li>\n        <li>Sizes just under a unit boundary were shown as 1024 of the smaller unit, such as &quot;1024 KiB&quot; for a 1048575-byte file. They now read &quot;1 MiB&quot;.</li>\n        <li>A distance of 999.5 m or more but under 1 km, in the GPX preview and the map search results, read &quot;1,000 m&quot;. It now reads &quot;1 km&quot;.</li>\n        <li>The icon picker did not find icons of a custom icon pack whose search terms contain capital letters (searching <code>proxmox</code> missed an icon listed as <code>Proxmox</code>).</li>\n        <li>Following links to two attachments of one note in quick succession could show the first attachment instead of the second.</li>\n        <li>Copying to the clipboard reported success when the browser refused the copy.</li>\n        <li>After a failed copy, copying text could put the earlier content on the clipboard instead of the selection.</li>\n        <li>On a phone, tapping a highlight, a board column or a chat highlight in the note panel scrolled the note without closing the panel.</li>\n        <li>Text, code and Markdown attachments opened on their own could not be scrolled.</li>\n        <li>Backlinks did not update when links to the open note were added or removed.</li>\n        <li>On mobile, a text note shown as a note map or in another view left a blank band at the bottom, held for the hidden formatting toolbar.</li>\n        <li>On tablets, the highlight around the active split had its top-left corner cut off.</li>\n        <li>On a narrow phone, the back button in the note's title bar overlapped the note icon.</li>\n        <li>After a note's type was changed, the read-only badge kept showing the previous type's state until the note was opened again.</li>\n        <li>The note icon did not change after changing a note's type.</li>\n        <li>In a right-to-left language, the buttons floating over maps, diagrams and other notes were rounded on the inside of each group instead of at its ends.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Table collection (1)</summary>\n    <ol>\n        <li>The rows of a table collection stayed at a fixed size, ignoring both the interface and the document font size.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Launch bar (4)</summary>\n    <ol>\n        <li>The icons of the vertical launch bar grew with the interface font size and no longer fit the bar, while the horizontal one kept its size.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/5713\">With a legacy theme, or a custom theme not based on the TriliumNext theme, the launch bar could not be scrolled when its launchers did not fit, including the bottom bar on mobile.</a></li>\n        <li>The sync status icon in the launch bar sat lower than the other icons.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12782\">The cog in the launch bar was labeled &quot;Settings&quot; while the page it opened was titled &quot;Options&quot;.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>LLM (1)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12563\">Editing a note through the LLM chat or the MCP server saved a revision even when the note had <code>#disableVersioning</code>, set on it or inherited from a parent.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Tables in text notes (2)</summary>\n    <ol>\n        <li>Tab in the last cell of a table added a row but put the caret after the table instead of in the new row.</li>\n        <li>Leaving a table with the arrow keys selected the whole table, so the next character typed replaced it; the caret now waits beside the table, where typing starts a paragraph.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Attributes (4)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11622\">When editing a label value from a fixed list in the attribute list, the dropdown arrow covered the end of the selected value.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12677\">Promoted attribute fields stayed empty, and checkboxes unchecked, when the note inherited its value from a parent or a template.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11161\">Turning a note off and back on in the Content Manager made its attributes non-inheritable, merged repeated values of the same attribute into one and moved them to the end of the attribute list.</a></li>\n        <li>Renaming a label or relation with a bulk action, or changing a relation's target in a promoted attribute or a table, made an inheritable attribute non-inheritable.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Mind map (1)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11230\">A mind map exported as SVG showed no node text when opened in an image viewer.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Tree (6)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/8660\"><em>Unprotect subtree</em> removed encryption without asking, behind the same &quot;Start protected session&quot; prompt as <em>Protect subtree</em>; both now say what they do, and unprotecting asks for confirmation.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/6641\">Creating a note reopened the collapsed parent of the note that was open, with &quot;Follow active note&quot; enabled.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12642\">After sorting the top-level notes, the Up and Down keys in the note tree stopped partway through the list.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/3851\">Dropping a note on the line just below an expanded note moved it out of that note, next to it, instead of making it the first child.</a></li>\n        <li>With the TriliumNext themes, note colors in the tree were shifted further from the chosen color than the theme intended.</li>\n        <li>On a tablet in the desktop layout, the note tree stopped short above the home indicator instead of scrolling under it.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Share (13)</summary>\n    <ol>\n        <li>A shared note with a template relation to a note whose ID started with <code>_template_</code> exposed that note's title and labels, including its <code>#shareCredentials</code>, to anonymous visitors.</li>\n        <li>Shared pages showed the whole note for an excerpt of a horizontal line or an empty paragraph.</li>\n        <li>Shared pages showed some Markdown notes as source code.</li>\n        <li>Links to an anchor in another shared note opened that note at its top.</li>\n        <li>Shared Markdown notes left out included notes and excerpts, and showed links by the ID of their note.</li>\n        <li>A link to an anchor scrolled to an anchor of the same name in an included note above it, on shared pages and in text notes.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/4880\">On a server that syncs with another instance, the link of a shared note pointed at the other instance instead of the server it was shared from.</a></li>\n        <li>On narrow screens, shared pages kept text squeezed beside wrapped embeds instead of stacking them.</li>\n        <li>Mermaid diagrams in shared text notes and in HTML exports stayed as code instead of being drawn.</li>\n        <li>A wide Mermaid diagram on a shared page ran past the text and under the table of contents instead of shrinking to fit.</li>\n        <li>Shared notes ignored a <code>#shareCredentials</code> password inherited from a note outside the share.</li>\n        <li>Shared notes ignored a <code>#shareHiddenFromTree</code> label inherited from a note outside the share.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12857\">Theme for Shared Kanboard in Dark Mode Inconsistent</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Collections (6)</summary>\n    <ol>\n        <li>The list of child notes under a note loaded its previews before the note's own text, went blank while the text loaded, loaded every preview a second time, and grew row by row as the previews arrived; the tiles of the grid view and the cards of a note's list of attachments now have the same height from the start.</li>\n        <li>Opening a collection right after a table collection could leave it blank, without its toolbar or content, when its view had been saved before.</li>\n        <li>In a presentation, the sidebar thumbnail of a slide with a gradient background lost the theme's slide color, so in the dark theme its text was hard to read.</li>\n        <li>Dialogs opened from inside a note, such as a board column's limit, a collection's properties or the code languages, were covered by the dimmed background and could not be used.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12772\">A PDF in a dashboard widget was cut off at a small height instead of filling the widget.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12673\">The list view cut note titles short to make room for their labels (such as a web clipping's page URL), down to a few letters on a phone.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Spreadsheet (3)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/11228\">Previewing or importing an <code>.xlsx</code> file with dropdown lists over whole columns, as import templates often have, froze Trilium for up to half a minute and used hundreds of megabytes of memory, even for a small file.</a></li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12621\">Spreadsheet loses conditional formatting sometimes</a></li>\n        <li>With the same spreadsheet open in two splits, pressing Enter in one moved the keyboard focus into the other.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Markdown (6)</summary>\n    <ol>\n        <li>In a Markdown note, the preview highlighted the wrong block and scrolled out of step after a collapsible block or other HTML written around Markdown.</li>\n        <li>A Markdown note did not render when its first heading held a character code that names no character.</li>\n        <li>Changes not saved yet were lost when the note was converted between text and Markdown elsewhere.</li>\n        <li>Text between dollar signs in a Markdown code block fenced with <code>~~~</code> or four backticks turned into placeholder text.</li>\n        <li>An included Markdown note shown in fullscreen ignored the preferred content width.</li>\n        <li>A code block whose last line was empty gained another empty line each time the note was exported to Markdown and imported again.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Tabs (1)</summary>\n    <ol>\n        <li>Starting Trilium added the note of every restored tab to the recent notes, and a tab opened in the background was added before it had been looked at.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Desktop (2)</summary>\n    <ol>\n        <li>With background effects on, the window briefly turned see-through while starting, before its Mica or vibrancy backdrop appeared, and switching the layout orientation kept the backdrop of the previous layout.</li>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/8008\">Installing the RPM package blocked installing other Electron apps (such as Unity Hub) with a file conflict under <code>/usr/lib/.build-id</code>.</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Flatpak (1)</summary>\n    <ol>\n        <li>The Flatpak app's icon looked squashed in app stores and launchers that show it at its largest size.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Board (1)</summary>\n    <ol>\n        <li>New cards did not appear on a board opened in quick edit.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Settings (2)</summary>\n    <ol>\n        <li>The font previews in the Fonts settings were drawn at the wrong size.</li>\n        <li>A backup taken by the setup screen was missing from the list of backups.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Authentication (1)</summary>\n    <ol>\n        <li>Stale session cookies left by a reverse proxy change caused &quot;Logged in session not found&quot; errors.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Calendar (1)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12777\">Calendar event popover opens behind the quick-edit popup</a></li>\n    </ol>\n</details>\n\n<details>\n    <summary>Drawing canvases (1)</summary>\n    <ol>\n        <li>Duplicating a canvas note left the copy without its images.</li>\n    </ol>\n</details>\n\n## ✨ Improvements\n\n1.  Text editor: [On new installations, following the link under the cursor moved from <kbd>Ctrl</kbd>+<kbd>Enter</kbd> to <kbd>Alt</kbd>+<kbd>Enter</kbd>, so <kbd>Ctrl</kbd>+<kbd>Enter</kbd> on a link in a to-do item no longer both opened the link and toggled the item. Existing installations keep their shortcut, which can be changed in Options → Keyboard shortcuts.](https://github.com/TriliumNext/Trilium/issues/12561)\n2.  Import and export: Text notes can be exported as Word documents, optionally into a Word template chosen with `~docxTemplate`, and Word, OpenDocument Text and RTF documents can be converted into text notes from the note menu.\n\n<details>\n    <summary>Interface (6)</summary>\n    <ol>\n        <li><a href=\"https://github.com/TriliumNext/Trilium/issues/12548\">Text notes can keep their title in the compact title bar instead of the large title above the content: set <em>Note title</em> to <em>Compact</em> in Options → Appearance.</a></li>\n        <li>A picture, drawing, PDF, video, audio file or Excel workbook attachment opened on its own now takes the full width of the window, as a note of the same kind does, and an office document in a note's list of attachments is no longer indented twice as far from the edges of its card as in the note list.</li>\n        <li>Stopped counting the attachments generated by Trilium in the status bar and the mobile note menu.</li>\n        <li>Added <em>Copy reference</em> and <em>Copy public link</em> to the headings of the outline.</li>\n        <li>Added the table of contents of Word, OpenDocument and EPUB files and of read-only PDFs to the Outline tab, with <em>Copy reference</em> on each heading.</li>\n        <li>Added a filter field to the Outline tab of the right sidebar.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Share (3)</summary>\n    <ol>\n        <li>Shared pages play an embedded or included video or audio file in the browser's player instead of offering it as a download.</li>\n        <li>Shared pages show an <em>Expandable</em> include collapsed under its title, as the app does, instead of showing all of its content.</li>\n        <li>Links to a heading of another note showed the heading on shared pages.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Spreadsheet (1)</summary>\n    <ol>\n        <li>An Excel workbook stored as a File note or opened as an attachment now opens in a read-only spreadsheet across the full width, with its sheets in tabs and a grid that stays fast however large the workbook is, instead of a converted page that froze on large files. In the note list and the list of attachments it is previewed by the top-left corner of its first sheet, reaching the edges of its card, and an office document shown again is taken from the cache instead of being converted again.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Text editor (11)</summary>\n    <ol>\n        <li>Add aside blocks for text notes: choose <em>Insert</em> → <em>Aside</em>, or type <code>/aside</code>, to set content apart in a box that the text can wrap around.</li>\n        <li>Make headings, code blocks and tables use the space beside an image that the text wraps around, instead of running under it or moving below it.</li>\n        <li>Add font and background colors to link previews.</li>\n        <li>Reorganized the <em>Insert</em> menu of the formatting toolbar and removed its <em>Internal link</em> entry, which the <em>Link</em> button already covers.</li>\n        <li>Made every code block an extended code block while the experimental <em>Extended code blocks</em> feature is on.</li>\n        <li>Added linking to a heading or an anchor of another note from the <em>Note</em> page of the link dialog.</li>\n        <li>Added linking to a heading or an anchor of a note from the <code>@</code> menu.</li>\n        <li>The link dialog and the <code>@</code> list offered the headings of a PDF as link targets, and a link to one opened the PDF at that heading.</li>\n        <li>The link dialog and the <code>@</code> list offered the headings and bookmarks of Word and OpenDocument text files and the table of contents of EPUB e-books as link targets, and a link to one opened the preview at that place.</li>\n        <li>Added lines on the scrollbar of text notes that mark the results of <em>Search in note</em>.</li>\n        <li>Added lines on the scrollbar of text notes that mark the text with a font or background color, in those colors, with an option to hide them.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Performance (1)</summary>\n    <ol>\n        <li>Read-only text notes open without loading the editor, and Vim mode and the highlighting of code blocks load only for a note that uses them.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Desktop (1)</summary>\n    <ol>\n        <li>The main window, and windows opened with <em>Open in new window</em>, now appear with the interface already complete, instead of showing an empty layout, then the tree fading in, during their first moments.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Tabs (1)</summary>\n    <ol>\n        <li>Dragging a tab out into a new window opens that window under the mouse cursor, with the tab under the pointer, instead of at a fixed spot on the screen.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>LLM (2)</summary>\n    <ol>\n        <li>When a web search provider or a model provider's endpoint could not be reached, the error said only &quot;fetch failed&quot; instead of why, such as a refused connection or an unreachable host.</li>\n        <li>Adding a web search provider now runs a test search and shows its first results or why it failed, and the AI provider and search provider setup offer <em>Retry</em> when they can't connect.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Markdown (2)</summary>\n    <ol>\n        <li>Added linking to a heading or an anchor of a note from the <code>@</code> menu and the link dialog.</li>\n        <li>Added linking to a paragraph of a Markdown note.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Code (2)</summary>\n    <ol>\n        <li>Colored the first 500 lines of long code previews instead of showing them all plain.</li>\n        <li>Code notes gained the Dracula, One Dark and Rosé Pine Dawn color schemes, and every existing scheme now has more readable contrast for its text, line numbers and selection.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Flatpak (1)</summary>\n    <ol>\n        <li>The Flatpak app has a new icon: the logo on a rounded light tile, as on the mobile app, sized like other app icons in app stores and launchers.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Quick edit (1)</summary>\n    <ol>\n        <li>Added a back button to quick edit, which returns to the previous note after following a link.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>General (1)</summary>\n    <ol>\n        <li>The demo document of a new installation has a &quot;Trip to Rome&quot; example that shows the newer note types and collections (board, calendar, table, dashboard, spreadsheet, PDF), and a presentation about Trilium.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Collections (1)</summary>\n    <ol>\n        <li>The list view shows a note's labels and relations as badges, as the jump to note results do.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Import and export (1)</summary>\n    <ol>\n        <li>OneNote pages with handwriting or drawings are imported as handwriting notes, with the ink, the text boxes and the images where they were on the page.</li>\n    </ol>\n</details>\n\n<details>\n    <summary>Launch bar (1)</summary>\n    <ol>\n        <li>The launch bar configuration popup has a maximize button that opens it in a tab.</li>\n    </ol>\n</details>\n\n## 📖 Documentation\n\n*   The keyboard shortcuts page listed <kbd>Alt</kbd>+<kbd>M</kbd> for distraction-free mode; Zen mode is on <kbd>F9</kbd>.\n\n## 🛠️ Technical updates\n\n1.  [Flatpak referencing an unsupported freedesktop platform](https://github.com/TriliumNext/Trilium/issues/12786)\n\n## 🔒️ Security improvements\n\n1.  On the desktop app, a web page could send notes to the web clipper endpoint, and with DNS rebinding could plant a script that ran when the app next started.\n2.  A visitor of a shared note could use the share search to read the titles, labels and content of notes that were never shared, one character at a time.\n3.  On the desktop app with network access enabled, setting the initial password is now restricted to the desktop app itself.\n4.  A note script could read any file of the user through the backup download of the desktop app.\n5.  Note icons are validated more strictly before they are displayed.\n6.  The desktop application no longer opens program files from a note without asking.\n7.  Safe import also disables scripts and other active content set through Markdown front matter, Evernote tags and Notion, Anytype or Obsidian properties.\n8.  A note script could switch off the encryption of the desktop app's backups, and so could restoring an unencrypted backup.\n9.  Anonymized databases kept the two-factor secrets, the login sessions and removed text, and a failed anonymization left an unscrubbed copy in the list.\n10.  A quote, a backslash or a line break in the title of a note inside a script broke the script, and a crafted title could add code to it.\n"
+        },
         {
           "version": "v0.107.0",
           "name": "v0.107.0",
@@ -26521,19 +26535,12 @@
           "releaseDate": "2025-10-22T20:17:48Z",
           "releaseUrl": "https://github.com/TriliumNext/Trilium/releases/tag/v0.99.3",
           "releaseNotes": "# v0.99.3\n> [!NOTE]\n> If you are interested in an [official mobile application](https://oss.issuehunt.io/r/TriliumNext/Trilium/issues/7447)  ([#7447](https://github.com/TriliumNext/Trilium/issues/7447)) or [multi-user support](https://oss.issuehunt.io/r/TriliumNext/Trilium/issues/4956) ([#4956](https://github.com/TriliumNext/Trilium/issues/4956)), consider offering financial support via IssueHunt (see links).\n\n> [!IMPORTANT]\n> If you enjoyed this release, consider showing a token of appreciation by:\n> \n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\n\n## 🐞 Bugfixes\n\n*   [Issues with the ribbon and some about dialogs when formatting locale is set to Chinese](https://github.com/TriliumNext/Trilium/issues/7444)\n*   Incorrect date format for Chinese.\n*   Development locale appearing in production.\n*   Split reverted on right-to-left languages\n*   Fixes for the Flatpak installation method:\n    *   [Flatpak Data Access Issue on install/update : permission issue](https://github.com/TriliumNext/Trilium/issues/7454)\n    *   [flatpak doesn't launch after install, needs no-sandbox](https://github.com/TriliumNext/Trilium/issues/5516)\n    *   Icon missing in Flatpak shortcut.\n*   [Trilium does not unlock after autolock](https://github.com/TriliumNext/Trilium/issues/7448) by @perfectra1n\n*   Note color not taken into consideration for reference links by @adoriandoran\n*   [Board view doesn't respond to Color tags](https://github.com/TriliumNext/Trilium/issues/7456) by @adoriandoran\n\n## 📖 Documentation\n\n*   Improve links & starting page in demo note by @tredondo\n\n## 🌍 Internationalization\n\n*   Added support for Italian\n*   Various translation improvements.\n\n## 🛠️ Technical updates\n\n*   Various dependency updates."
-        },
-        {
-          "version": "v0.99.2",
-          "name": "v0.99.2",
-          "releaseDate": "2025-10-21T05:39:05Z",
-          "releaseUrl": "https://github.com/TriliumNext/Trilium/releases/tag/v0.99.2",
-          "releaseNotes": "# v0.99.2\r\n\r\n> [!NOTE]\r\n> If you are interested in an [official mobile application](https://oss.issuehunt.io/r/TriliumNext/Trilium/issues/7447)  ([#7447](https://github.com/TriliumNext/Trilium/issues/7447)) or [multi-user support](https://oss.issuehunt.io/r/TriliumNext/Trilium/issues/4956) ([#4956](https://github.com/TriliumNext/Trilium/issues/4956)), consider offering financial support via IssueHunt (see links).\r\n\r\n> [!IMPORTANT]\r\n> If you enjoyed this release, consider showing a token of appreciation by:\r\n> \r\n> *   Pressing the “Star” button on [GitHub](https://github.com/TriliumNext/Trilium) (top-right).\r\n> *   Considering a one-time or recurrent donation to the [lead developer](https://github.com/eliandoran) via [GitHub Sponsors](https://github.com/sponsors/eliandoran) or [PayPal](https://paypal.me/eliandoran).\r\n\r\n## 💡 Key highlights\r\n\r\n*   Presentations can now be created directly from within Trilium, including being able to present in full screen.\r\n    *   Presentations are a new type of collections.\r\n    *   For more information, consult the in-app documentation or the [online documentation](https://docs.triliumnotes.org/User%20Guide/User%20Guide/Note%20Types/Collections/Presentation%20View.html).\r\n*   The whole printing mechanism was redesigned from ground up.\r\n    *   This should translate to more stable printing or exporting to PDF across note types.\r\n    *   The new Presentation collection can also be exported as PDF.\r\n    *   For more information, consult the [documentation](https://docs.triliumnotes.org/User%20Guide/User%20Guide/Basic%20Concepts%20and%20Features/Notes/Printing%20%2526%20Exporting%20as%20PDF.html).\r\n\r\n## 🐞 Bugfixes\r\n\r\n*   Relation map: floating buttons stuck when showing source.\r\n*   [Mobile formatting toolbar appears cut off.](https://github.com/TriliumNext/Trilium/issues/7206)\r\n*   [Table View Max nesting depth not working](https://github.com/TriliumNext/Trilium/issues/7204)\r\n*   [Expand and Collapse buttons only work on refresh](https://github.com/TriliumNext/Trilium/issues/7209)\r\n*   <kbd>Enter</kbd> not working on Quick Search.\r\n*   Modifying an equation would reset its size, foreground color and background color.\r\n*   [Instances of Built-in Templates inherit `#excludeFromNoteMap`](https://github.com/TriliumNext/Trilium/issues/7187)\r\n*   [Background effects on Windows 11 were affected by custom title bar selection.](https://github.com/TriliumNext/Trilium/commit/5d8f789791f699d06e49123e672b1ad62b1d7ee7#commitcomment-165811641)\r\n*   [When creating a new note in the calendar view, the default name is not selected by default](https://github.com/TriliumNext/Trilium/issues/7289)\r\n*   [Wrong focus in protected session dialog](https://github.com/TriliumNext/Trilium/issues/7251)\r\n*   [Title bar buttons not centered on macOS](https://github.com/TriliumNext/Trilium/issues/7257)\r\n*   [Notes with children in collection list view are displayed twice](https://github.com/TriliumNext/Trilium/issues/7301)\r\n*   [The background color of a table's header remains black](https://github.com/TriliumNext/Trilium/issues/7230)\r\n*   [Keep the color of the note titles even after selection in the new theme](https://github.com/TriliumNext/Trilium/issues/3634) by @adoriandoran\r\n*   Search results:\r\n    *   Collection would appear twice.\r\n    *   Infinite recursion issues due to nesting, when using collections such as table.\r\n    *   [Note path was no longer displayed.](https://github.com/TriliumNext/Trilium/issues/7404)\r\n    *   All collection types are now supported by the search.\r\n*   Importing notes without selection imports previous selection\r\n*   [Failed to connect to Wayland display: No such file or directory](https://github.com/TriliumNext/Trilium/issues/7208)\r\n\r\n## ✨ Improvements\r\n\r\n*   Board view enhancements:\r\n    *   Basic keyboard interaction using <kbd>Tab</kbd> and <kbd>Shift</kbd>+<kbd>Tab</kbd> (consult the User Guide).\r\n    *   The column title is now visible even if the column is scrolled.\r\n*   Custom HTML snippets in shared pages by @kleutzinger\r\n*   Text notes: [Allow accessing `obsidian:` links](https://github.com/TriliumNext/Trilium/issues/7207)\r\n*   Allow any date for first day of the week by @werererer\r\n*   Searches now have the _Collection Properties_ tab, to change the display mode from a list to one of the collections.\r\n*   [Clarify importing .zip structures when importing notes](https://github.com/TriliumNext/Trilium/issues/7429)\r\n*   [Style overhaul for the Canvas note type](https://github.com/TriliumNext/Trilium/pull/7372) by @adoriandoran\r\n\r\n## 📖 Documentation\r\n\r\n*   Various improvements and clarifications.\r\n\r\n## 🌍 Internationalization\r\n\r\n*   Support for Portuguese (Portugal).\r\n*   Support for Arabic.\r\n\r\n## 🛠️ Technical updates\r\n\r\n*   Fixed Nix flake.\r\n*   Preliminary support for right-to-left languages for the UI."
         }
       ]
     },
     "xournalpp": {
       "name": "Xournal++",
-      "lastFetch": "2026-11-28T15:45:58.873Z",
+      "lastFetch": "2026-11-29T15:46:41.025Z",
       "sourceUrl": "https://api.github.com/repos/xournalpp/xournalpp/releases",
       "releases": [
         {
@@ -26686,7 +26693,7 @@
     },
     "etcher": {
       "name": "balenaEtcher",
-      "lastFetch": "2026-11-28T15:46:00.328Z",
+      "lastFetch": "2026-11-29T15:46:42.296Z",
       "sourceUrl": "https://api.github.com/repos/balena-io/etcher/releases",
       "releases": [
         {
@@ -26826,7 +26833,7 @@
     },
     "bedrock-linux": {
       "name": "Bedrock Linux",
-      "lastFetch": "2026-11-28T15:46:01.161Z",
+      "lastFetch": "2026-11-29T15:46:43.019Z",
       "sourceUrl": "https://api.github.com/repos/bedrocklinux/bedrocklinux-userland/releases",
       "releases": [
         {
@@ -26973,7 +26980,7 @@
     },
     "dietpi": {
       "name": "DietPi",
-      "lastFetch": "2026-11-28T15:46:01.472Z",
+      "lastFetch": "2026-11-29T15:46:43.319Z",
       "sourceUrl": "https://api.github.com/repos/MichaIng/DietPi/releases",
       "releases": [
         {
@@ -27112,7 +27119,7 @@
     },
     "elementary-os": {
       "name": "elementary OS",
-      "lastFetch": "2026-11-28T15:46:02.027Z",
+      "lastFetch": "2026-11-29T15:46:43.790Z",
       "sourceUrl": "https://api.github.com/repos/elementary/os/releases",
       "releases": [
         {
@@ -27265,7 +27272,7 @@
     },
     "libreelec": {
       "name": "LibreELEC",
-      "lastFetch": "2026-11-28T15:46:02.589Z",
+      "lastFetch": "2026-11-29T15:46:44.434Z",
       "sourceUrl": "https://api.github.com/repos/LibreELEC/LibreELEC.tv/releases",
       "releases": [
         {
@@ -27418,7 +27425,7 @@
     },
     "openwrt": {
       "name": "OpenWrt",
-      "lastFetch": "2026-11-28T15:46:03.182Z",
+      "lastFetch": "2026-11-29T15:46:44.963Z",
       "sourceUrl": "https://api.github.com/repos/openwrt/openwrt/releases",
       "releases": [
         {
@@ -27577,7 +27584,7 @@
     },
     "puppy-linux": {
       "name": "Puppy Linux",
-      "lastFetch": "2026-11-28T15:46:03.900Z",
+      "lastFetch": "2026-11-29T15:46:45.655Z",
       "sourceUrl": "https://api.github.com/repos/puppylinux-woof-CE/woof-CE/releases",
       "releases": [
         {
@@ -27612,7 +27619,7 @@
     },
     "raspberry-pi-imager": {
       "name": "Raspberry Pi Imager",
-      "lastFetch": "2026-11-28T15:46:04.533Z",
+      "lastFetch": "2026-11-29T15:46:46.083Z",
       "sourceUrl": "https://api.github.com/repos/raspberrypi/rpi-imager/releases",
       "releases": [
         {
@@ -27759,7 +27766,7 @@
     },
     "reactos": {
       "name": "ReactOS",
-      "lastFetch": "2026-11-28T15:46:04.806Z",
+      "lastFetch": "2026-11-29T15:46:46.279Z",
       "sourceUrl": "https://api.github.com/repos/reactos/reactos/releases",
       "releases": [
         {
@@ -27836,7 +27843,7 @@
     },
     "redox-os": {
       "name": "Redox OS",
-      "lastFetch": "2026-11-28T15:46:05.148Z",
+      "lastFetch": "2026-11-29T15:46:46.561Z",
       "sourceUrl": "https://api.github.com/repos/redox-os/redox/releases",
       "releases": [
         {
@@ -27968,7 +27975,7 @@
     },
     "ubuntu": {
       "name": "Ubuntu",
-      "lastFetch": "2026-11-28T15:46:06.863Z",
+      "lastFetch": "2026-11-29T15:46:48.810Z",
       "sourceUrl": "https://cloud-images.ubuntu.com/releases/streams/v1/com.ubuntu.cloud:released:download.json",
       "releases": [
         {
@@ -28115,7 +28122,7 @@
     },
     "ventoy": {
       "name": "Ventoy",
-      "lastFetch": "2026-11-28T15:46:07.413Z",
+      "lastFetch": "2026-11-29T15:46:49.373Z",
       "sourceUrl": "https://api.github.com/repos/ventoy/Ventoy/releases",
       "releases": [
         {
@@ -28274,7 +28281,7 @@
     },
     "adguard-home": {
       "name": "AdGuard Home",
-      "lastFetch": "2026-11-28T15:46:09.125Z",
+      "lastFetch": "2026-11-29T15:46:51.152Z",
       "sourceUrl": "https://api.github.com/repos/AdguardTeam/AdGuardHome/releases",
       "releases": [
         {
@@ -28421,7 +28428,7 @@
     },
     "aircrack-ng": {
       "name": "Aircrack-ng",
-      "lastFetch": "2026-11-28T15:46:09.408Z",
+      "lastFetch": "2026-11-29T15:46:51.414Z",
       "sourceUrl": "https://api.github.com/repos/aircrack-ng/aircrack-ng/releases",
       "releases": [
         {
@@ -28491,7 +28498,7 @@
     },
     "certbot": {
       "name": "Certbot",
-      "lastFetch": "2026-11-28T15:46:10.022Z",
+      "lastFetch": "2026-11-29T15:46:51.898Z",
       "sourceUrl": "https://api.github.com/repos/certbot/certbot/releases",
       "releases": [
         {
@@ -28638,7 +28645,7 @@
     },
     "endlessh": {
       "name": "endlessh",
-      "lastFetch": "2026-11-28T15:46:10.261Z",
+      "lastFetch": "2026-11-29T15:46:52.123Z",
       "sourceUrl": "https://api.github.com/repos/skeeto/endlessh/releases",
       "releases": [
         {
@@ -28652,7 +28659,7 @@
     },
     "fail2ban": {
       "name": "Fail2ban",
-      "lastFetch": "2026-11-28T15:46:10.578Z",
+      "lastFetch": "2026-11-29T15:46:52.402Z",
       "sourceUrl": "https://api.github.com/repos/fail2ban/fail2ban/releases",
       "releases": [
         {
@@ -28799,7 +28806,7 @@
     },
     "gobuster": {
       "name": "Gobuster",
-      "lastFetch": "2026-11-28T15:46:10.941Z",
+      "lastFetch": "2026-11-29T15:46:52.665Z",
       "sourceUrl": "https://api.github.com/repos/OJ/gobuster/releases",
       "releases": [
         {
@@ -28897,7 +28904,7 @@
     },
     "hashcat": {
       "name": "Hashcat",
-      "lastFetch": "2026-11-28T15:46:11.247Z",
+      "lastFetch": "2026-11-29T15:46:52.940Z",
       "sourceUrl": "https://api.github.com/repos/hashcat/hashcat/releases",
       "releases": [
         {
@@ -29044,7 +29051,7 @@
     },
     "keepassxc": {
       "name": "KeePassXC",
-      "lastFetch": "2026-11-28T15:46:11.928Z",
+      "lastFetch": "2026-11-29T15:46:53.672Z",
       "sourceUrl": "https://api.github.com/repos/keepassxreboot/keepassxc/releases",
       "releases": [
         {
@@ -29191,7 +29198,7 @@
     },
     "masscan": {
       "name": "Masscan",
-      "lastFetch": "2026-11-28T15:46:12.170Z",
+      "lastFetch": "2026-11-29T15:46:53.930Z",
       "sourceUrl": "https://api.github.com/repos/robertdavidgraham/masscan/releases",
       "releases": [
         {
@@ -29254,7 +29261,7 @@
     },
     "onionshare": {
       "name": "OnionShare",
-      "lastFetch": "2026-11-28T15:46:12.608Z",
+      "lastFetch": "2026-11-29T15:46:54.337Z",
       "sourceUrl": "https://api.github.com/repos/onionshare/onionshare/releases",
       "releases": [
         {
@@ -29401,7 +29408,7 @@
     },
     "owasp-zap": {
       "name": "OWASP ZAP",
-      "lastFetch": "2026-11-28T15:46:12.973Z",
+      "lastFetch": "2026-11-29T15:46:54.680Z",
       "sourceUrl": "https://api.github.com/repos/zaproxy/zaproxy/releases",
       "releases": [
         {
@@ -29429,7 +29436,7 @@
     },
     "pi-hole": {
       "name": "Pi-hole",
-      "lastFetch": "2026-11-28T15:46:13.343Z",
+      "lastFetch": "2026-11-29T15:46:55.040Z",
       "sourceUrl": "https://api.github.com/repos/pi-hole/pi-hole/releases",
       "releases": [
         {
@@ -29576,7 +29583,7 @@
     },
     "privacy-badger": {
       "name": "Privacy Badger",
-      "lastFetch": "2026-11-28T15:46:13.720Z",
+      "lastFetch": "2026-11-29T15:46:55.377Z",
       "sourceUrl": "https://api.github.com/repos/EFForg/privacybadger/releases",
       "releases": [
         {
@@ -29723,7 +29730,7 @@
     },
     "sqlmap": {
       "name": "sqlmap",
-      "lastFetch": "2026-11-28T15:46:13.967Z",
+      "lastFetch": "2026-11-29T15:46:55.598Z",
       "sourceUrl": "https://api.github.com/repos/sqlmapproject/sqlmap/releases",
       "releases": [
         {
@@ -29807,7 +29814,7 @@
     },
     "suricata": {
       "name": "Suricata",
-      "lastFetch": "2026-11-28T15:46:14.350Z",
+      "lastFetch": "2026-11-29T15:46:55.985Z",
       "sourceUrl": "https://api.github.com/repos/OISF/suricata/releases",
       "releases": [
         {
@@ -29954,7 +29961,7 @@
     },
     "ublock-origin": {
       "name": "uBlock Origin",
-      "lastFetch": "2026-11-28T15:46:15.094Z",
+      "lastFetch": "2026-11-29T15:46:56.519Z",
       "sourceUrl": "https://api.github.com/repos/gorhill/uBlock/releases",
       "releases": [
         {
@@ -30101,7 +30108,7 @@
     },
     "vaultwarden": {
       "name": "Vaultwarden",
-      "lastFetch": "2026-11-28T15:46:15.481Z",
+      "lastFetch": "2026-11-29T15:46:56.841Z",
       "sourceUrl": "https://api.github.com/repos/dani-garcia/vaultwarden/releases",
       "releases": [
         {
@@ -30248,7 +30255,7 @@
     },
     "veracrypt": {
       "name": "VeraCrypt",
-      "lastFetch": "2026-11-28T15:46:16.376Z",
+      "lastFetch": "2026-11-29T15:46:57.530Z",
       "sourceUrl": "https://api.github.com/repos/veracrypt/VeraCrypt/releases",
       "releases": [
         {
@@ -30395,7 +30402,7 @@
     },
     "wazuh": {
       "name": "Wazuh",
-      "lastFetch": "2026-11-28T15:46:16.850Z",
+      "lastFetch": "2026-11-29T15:46:57.963Z",
       "sourceUrl": "https://api.github.com/repos/wazuh/wazuh/releases",
       "releases": [
         {
@@ -30542,7 +30549,7 @@
     },
     "zeek": {
       "name": "Zeek",
-      "lastFetch": "2026-11-28T15:46:17.452Z",
+      "lastFetch": "2026-11-29T15:46:58.649Z",
       "sourceUrl": "https://api.github.com/repos/zeek/zeek/releases",
       "releases": [
         {
@@ -30689,7 +30696,7 @@
     },
     "bleachbit": {
       "name": "BleachBit",
-      "lastFetch": "2026-11-28T15:46:17.910Z",
+      "lastFetch": "2026-11-29T15:46:59.094Z",
       "sourceUrl": "https://api.github.com/repos/bleachbit/bleachbit/releases",
       "releases": [
         {
@@ -30822,7 +30829,7 @@
     },
     "borgbackup": {
       "name": "BorgBackup",
-      "lastFetch": "2026-11-28T15:46:18.887Z",
+      "lastFetch": "2026-11-29T15:47:00.010Z",
       "sourceUrl": "https://api.github.com/repos/borgbackup/borg/releases",
       "releases": [
         {
@@ -30969,7 +30976,7 @@
     },
     "btop": {
       "name": "btop",
-      "lastFetch": "2026-11-28T15:46:19.435Z",
+      "lastFetch": "2026-11-29T15:47:00.558Z",
       "sourceUrl": "https://api.github.com/repos/aristocratos/btop/releases",
       "releases": [
         {
@@ -31116,7 +31123,7 @@
     },
     "duf": {
       "name": "duf",
-      "lastFetch": "2026-11-28T15:46:19.840Z",
+      "lastFetch": "2026-11-29T15:47:00.917Z",
       "sourceUrl": "https://api.github.com/repos/muesli/duf/releases",
       "releases": [
         {
@@ -31221,7 +31228,7 @@
     },
     "dust": {
       "name": "dust",
-      "lastFetch": "2026-11-28T15:46:20.334Z",
+      "lastFetch": "2026-11-29T15:47:01.573Z",
       "sourceUrl": "https://api.github.com/repos/bootandy/dust/releases",
       "releases": [
         {
@@ -31368,7 +31375,7 @@
     },
     "fastfetch": {
       "name": "fastfetch",
-      "lastFetch": "2026-11-28T15:46:23.066Z",
+      "lastFetch": "2026-11-29T15:47:04.368Z",
       "sourceUrl": "https://api.github.com/repos/fastfetch-cli/fastfetch/releases",
       "releases": [
         {
@@ -31515,7 +31522,7 @@
     },
     "glances": {
       "name": "Glances",
-      "lastFetch": "2026-11-28T15:46:23.450Z",
+      "lastFetch": "2026-11-29T15:47:04.679Z",
       "sourceUrl": "https://api.github.com/repos/nicolargo/glances/releases",
       "releases": [
         {
@@ -31662,7 +31669,7 @@
     },
     "headscale": {
       "name": "Headscale",
-      "lastFetch": "2026-11-28T15:46:24.494Z",
+      "lastFetch": "2026-11-29T15:47:05.684Z",
       "sourceUrl": "https://api.github.com/repos/juanfont/headscale/releases",
       "releases": [
         {
@@ -31809,7 +31816,7 @@
     },
     "htop": {
       "name": "htop",
-      "lastFetch": "2026-11-28T15:46:24.848Z",
+      "lastFetch": "2026-11-29T15:47:06.045Z",
       "sourceUrl": "https://api.github.com/repos/htop-dev/htop/releases",
       "releases": [
         {
@@ -31956,7 +31963,7 @@
     },
     "kopia": {
       "name": "Kopia",
-      "lastFetch": "2026-11-28T15:46:26.047Z",
+      "lastFetch": "2026-11-29T15:47:07.266Z",
       "sourceUrl": "https://api.github.com/repos/kopia/kopia/releases",
       "releases": [
         {
@@ -32103,7 +32110,7 @@
     },
     "lsd": {
       "name": "lsd",
-      "lastFetch": "2026-11-28T15:46:26.509Z",
+      "lastFetch": "2026-11-29T15:47:07.742Z",
       "sourceUrl": "https://api.github.com/repos/lsd-rs/lsd/releases",
       "releases": [
         {
@@ -32250,7 +32257,7 @@
     },
     "nnn": {
       "name": "nnn",
-      "lastFetch": "2026-11-28T15:46:26.929Z",
+      "lastFetch": "2026-11-29T15:47:08.234Z",
       "sourceUrl": "https://api.github.com/repos/jarun/nnn/releases",
       "releases": [
         {
@@ -32397,7 +32404,7 @@
     },
     "portainer": {
       "name": "Portainer",
-      "lastFetch": "2026-11-28T15:46:27.861Z",
+      "lastFetch": "2026-11-29T15:47:09.399Z",
       "sourceUrl": "https://api.github.com/repos/portainer/portainer/releases",
       "releases": [
         {
@@ -32544,7 +32551,7 @@
     },
     "rclone": {
       "name": "rclone",
-      "lastFetch": "2026-11-28T15:46:29.716Z",
+      "lastFetch": "2026-11-29T15:47:12.663Z",
       "sourceUrl": "https://api.github.com/repos/rclone/rclone/releases",
       "releases": [
         {
@@ -32691,7 +32698,7 @@
     },
     "restic": {
       "name": "restic",
-      "lastFetch": "2026-11-28T15:46:30.381Z",
+      "lastFetch": "2026-11-29T15:47:13.398Z",
       "sourceUrl": "https://api.github.com/repos/restic/restic/releases",
       "releases": [
         {
@@ -32838,7 +32845,7 @@
     },
     "rmlint": {
       "name": "rmlint",
-      "lastFetch": "2026-11-28T15:46:30.661Z",
+      "lastFetch": "2026-11-29T15:47:13.633Z",
       "sourceUrl": "https://api.github.com/repos/sahib/rmlint/releases",
       "releases": [
         {
@@ -32985,7 +32992,7 @@
     },
     "syncthing": {
       "name": "Syncthing",
-      "lastFetch": "2026-11-28T15:46:32.532Z",
+      "lastFetch": "2026-11-29T15:47:15.252Z",
       "sourceUrl": "https://api.github.com/repos/syncthing/syncthing/releases",
       "releases": [
         {
@@ -33132,7 +33139,7 @@
     },
     "timeshift": {
       "name": "Timeshift",
-      "lastFetch": "2026-11-28T15:46:32.763Z",
+      "lastFetch": "2026-11-29T15:47:15.464Z",
       "sourceUrl": "https://api.github.com/repos/linuxmint/timeshift/releases",
       "releases": [
         {
@@ -33181,7 +33188,7 @@
     },
     "tlp": {
       "name": "TLP",
-      "lastFetch": "2026-11-28T15:46:33.069Z",
+      "lastFetch": "2026-11-29T15:47:15.792Z",
       "sourceUrl": "https://api.github.com/repos/linrunner/TLP/releases",
       "releases": [
         {
@@ -33328,7 +33335,7 @@
     },
     "yazi": {
       "name": "yazi",
-      "lastFetch": "2026-11-28T15:46:33.541Z",
+      "lastFetch": "2026-11-29T15:47:16.347Z",
       "sourceUrl": "https://api.github.com/repos/sxyazi/yazi/releases",
       "releases": [
         {
@@ -33475,7 +33482,7 @@
     },
     "anime4k": {
       "name": "Anime4K",
-      "lastFetch": "2026-11-28T15:46:33.820Z",
+      "lastFetch": "2026-11-29T15:47:16.604Z",
       "sourceUrl": "https://api.github.com/repos/bloc97/Anime4K/releases",
       "releases": [
         {
@@ -33524,7 +33531,7 @@
     },
     "celluloid": {
       "name": "Celluloid",
-      "lastFetch": "2026-11-28T15:46:34.127Z",
+      "lastFetch": "2026-11-29T15:47:16.949Z",
       "sourceUrl": "https://api.github.com/repos/celluloid-player/celluloid/releases",
       "releases": [
         {
@@ -33671,7 +33678,7 @@
     },
     "clapper": {
       "name": "Clapper",
-      "lastFetch": "2026-11-28T15:46:34.407Z",
+      "lastFetch": "2026-11-29T15:47:17.260Z",
       "sourceUrl": "https://api.github.com/repos/Rafostar/clapper/releases",
       "releases": [
         {
@@ -33769,7 +33776,7 @@
     },
     "flowblade": {
       "name": "Flowblade",
-      "lastFetch": "2026-11-28T15:46:34.714Z",
+      "lastFetch": "2026-11-29T15:47:17.556Z",
       "sourceUrl": "https://api.github.com/repos/jliljebl/flowblade/releases",
       "releases": [
         {
@@ -33916,7 +33923,7 @@
     },
     "handbrake": {
       "name": "HandBrake",
-      "lastFetch": "2026-11-28T15:46:35.331Z",
+      "lastFetch": "2026-11-29T15:47:18.234Z",
       "sourceUrl": "https://api.github.com/repos/HandBrake/HandBrake/releases",
       "releases": [
         {
@@ -34069,7 +34076,7 @@
     },
     "losslesscut": {
       "name": "LosslessCut",
-      "lastFetch": "2026-11-28T15:46:36.594Z",
+      "lastFetch": "2026-11-29T15:47:19.781Z",
       "sourceUrl": "https://api.github.com/repos/mifi/lossless-cut/releases",
       "releases": [
         {
@@ -34216,7 +34223,7 @@
     },
     "mpv": {
       "name": "mpv",
-      "lastFetch": "2026-11-28T15:46:37.044Z",
+      "lastFetch": "2026-11-29T15:47:20.212Z",
       "sourceUrl": "https://api.github.com/repos/mpv-player/mpv/releases",
       "releases": [
         {
@@ -34363,7 +34370,7 @@
     },
     "natron": {
       "name": "Natron",
-      "lastFetch": "2026-11-28T15:46:37.436Z",
+      "lastFetch": "2026-11-29T15:47:20.624Z",
       "sourceUrl": "https://api.github.com/repos/NatronGitHub/Natron/releases",
       "releases": [
         {
@@ -34510,7 +34517,7 @@
     },
     "obs-studio": {
       "name": "OBS Studio",
-      "lastFetch": "2026-11-28T15:46:38.483Z",
+      "lastFetch": "2026-11-29T15:47:21.609Z",
       "sourceUrl": "https://api.github.com/repos/obsproject/obs-studio/releases",
       "releases": [
         {
@@ -34663,7 +34670,7 @@
     },
     "openshot": {
       "name": "OpenShot",
-      "lastFetch": "2026-11-28T15:46:39.696Z",
+      "lastFetch": "2026-11-29T15:47:22.752Z",
       "sourceUrl": "https://api.github.com/repos/OpenShot/openshot-qt/releases",
       "releases": [
         {
@@ -34810,7 +34817,7 @@
     },
     "peek": {
       "name": "Peek",
-      "lastFetch": "2026-11-28T15:46:39.948Z",
+      "lastFetch": "2026-11-29T15:47:23.022Z",
       "sourceUrl": "https://api.github.com/repos/phw/peek/releases",
       "releases": [
         {
@@ -34957,7 +34964,7 @@
     },
     "screentogif": {
       "name": "ScreenToGif",
-      "lastFetch": "2026-11-28T15:46:40.580Z",
+      "lastFetch": "2026-11-29T15:47:23.608Z",
       "sourceUrl": "https://api.github.com/repos/NickeManarin/ScreenToGif/releases",
       "releases": [
         {
@@ -35104,7 +35111,7 @@
     },
     "sharex": {
       "name": "ShareX",
-      "lastFetch": "2026-11-28T15:46:40.996Z",
+      "lastFetch": "2026-11-29T15:47:23.981Z",
       "sourceUrl": "https://api.github.com/repos/ShareX/ShareX/releases",
       "releases": [
         {
@@ -35251,7 +35258,7 @@
     },
     "shotcut": {
       "name": "Shotcut",
-      "lastFetch": "2026-11-28T15:46:41.879Z",
+      "lastFetch": "2026-11-29T15:47:25.024Z",
       "sourceUrl": "https://api.github.com/repos/mltframework/shotcut/releases",
       "releases": [
         {
@@ -35398,7 +35405,7 @@
     },
     "smplayer": {
       "name": "SMPlayer",
-      "lastFetch": "2026-11-28T15:46:42.569Z",
+      "lastFetch": "2026-11-29T15:47:25.624Z",
       "sourceUrl": "https://api.github.com/repos/smplayer-dev/smplayer/releases",
       "releases": [
         {
@@ -35468,7 +35475,7 @@
     },
     "vapoursynth": {
       "name": "VapourSynth",
-      "lastFetch": "2026-11-28T15:46:43.102Z",
+      "lastFetch": "2026-11-29T15:47:26.132Z",
       "sourceUrl": "https://api.github.com/repos/vapoursynth/vapoursynth/releases",
       "releases": [
         {
@@ -35621,7 +35628,7 @@
     },
     "vokoscreenng": {
       "name": "VokoscreenNG",
-      "lastFetch": "2026-11-28T15:46:44.151Z",
+      "lastFetch": "2026-11-29T15:47:27.275Z",
       "sourceUrl": "https://api.github.com/repos/vkohaupt/vokoscreenNG/releases",
       "releases": [
         {
