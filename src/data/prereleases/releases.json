@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T12:01:18.483Z",
+  "updatedAt": "2026-11-29T12:14:08.806Z",
   "applications": [
     {
       "id": "penpot",
@@ -339,7 +339,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:03.793Z"
+      "updatedAt": "2026-11-29T12:12:47.791Z"
     },
     {
       "id": "krita",
@@ -656,7 +656,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:05.093Z"
+      "updatedAt": "2026-11-29T12:12:49.361Z"
     },
     {
       "id": "gimp",
@@ -868,7 +868,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:06.243Z"
+      "updatedAt": "2026-11-29T12:12:50.719Z"
     },
     {
       "id": "inkscape",
@@ -1163,7 +1163,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:07.075Z"
+      "updatedAt": "2026-11-29T12:12:52.068Z"
     },
     {
       "id": "freecad",
@@ -3512,7 +3512,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:08.886Z"
+      "updatedAt": "2026-11-29T12:12:53.698Z"
     },
     {
       "id": "kicad",
@@ -3851,7 +3851,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:09.546Z"
+      "updatedAt": "2026-11-29T12:12:54.901Z"
     },
     {
       "id": "prusaslicer",
@@ -4608,7 +4608,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:10.854Z"
+      "updatedAt": "2026-11-29T12:12:56.042Z"
     },
     {
       "id": "orcaslicer",
@@ -5781,7 +5781,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:12.442Z"
+      "updatedAt": "2026-11-29T12:12:57.549Z"
     },
     {
       "id": "openscad",
@@ -6014,7 +6014,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:13.126Z"
+      "updatedAt": "2026-11-29T12:12:58.152Z"
     },
     {
       "id": "scribus",
@@ -6144,7 +6144,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:13.882Z"
+      "updatedAt": "2026-11-29T12:12:59.028Z"
     },
     {
       "id": "obs-studio",
@@ -8073,7 +8073,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:15.327Z"
+      "updatedAt": "2026-11-29T12:13:00.545Z"
     },
     {
       "id": "audacity",
@@ -8907,7 +8907,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:16.411Z"
+      "updatedAt": "2026-11-29T12:13:01.529Z"
     },
     {
       "id": "kdenlive",
@@ -8915,7 +8915,7 @@
       "slug": "kdenlive",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:00:17.077Z"
+      "updatedAt": "2026-11-29T12:13:02.188Z"
     },
     {
       "id": "shotcut",
@@ -10484,7 +10484,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:18.386Z"
+      "updatedAt": "2026-11-29T12:13:03.326Z"
     },
     {
       "id": "handbrake",
@@ -10554,7 +10554,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:19.577Z"
+      "updatedAt": "2026-11-29T12:13:04.392Z"
     },
     {
       "id": "darktable",
@@ -10565,40 +10565,40 @@
         {
           "version": "nightly",
           "tag": "nightly",
-          "name": "Darktable nightly build 20261128",
+          "name": "Darktable nightly build 20261129",
           "releaseType": "Nightly",
-          "date": "2026-11-28T00:46:50.000Z",
+          "date": "2026-11-29T00:46:18.000Z",
           "url": "https://github.com/darktable-org/darktable/releases/tag/nightly",
           "source": "GitHub",
           "prerelease": true,
           "assets": [
             {
-              "name": "Darktable-5.7.0+2432.gf9fe424ef6-aarch64.AppImage",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2432.gf9fe424ef6-aarch64.AppImage"
+              "name": "Darktable-5.7.0+2447.gd6fe2d74d6-aarch64.AppImage",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2447.gd6fe2d74d6-aarch64.AppImage"
             },
             {
-              "name": "Darktable-5.7.0+2432.gf9fe424ef6-aarch64.AppImage.zsync",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2432.gf9fe424ef6-aarch64.AppImage.zsync"
+              "name": "Darktable-5.7.0+2447.gd6fe2d74d6-aarch64.AppImage.zsync",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2447.gd6fe2d74d6-aarch64.AppImage.zsync"
             },
             {
-              "name": "darktable-5.7.0+2432.gf9fe424ef6-arm64.dmg",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2432.gf9fe424ef6-arm64.dmg"
+              "name": "darktable-5.7.0+2447.gd6fe2d74d6-arm64.dmg",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2447.gd6fe2d74d6-arm64.dmg"
             },
             {
-              "name": "darktable-5.7.0+2432.gf9fe424ef6-win64.exe",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2432.gf9fe424ef6-win64.exe"
+              "name": "darktable-5.7.0+2447.gd6fe2d74d6-win64.exe",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2447.gd6fe2d74d6-win64.exe"
             },
             {
-              "name": "darktable-5.7.0+2432.gf9fe424ef6-woa64.exe",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2432.gf9fe424ef6-woa64.exe"
+              "name": "darktable-5.7.0+2447.gd6fe2d74d6-woa64.exe",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2447.gd6fe2d74d6-woa64.exe"
             },
             {
-              "name": "Darktable-5.7.0+2432.gf9fe424ef6-x86_64.AppImage",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2432.gf9fe424ef6-x86_64.AppImage"
+              "name": "Darktable-5.7.0+2447.gd6fe2d74d6-x86_64.AppImage",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2447.gd6fe2d74d6-x86_64.AppImage"
             },
             {
-              "name": "Darktable-5.7.0+2432.gf9fe424ef6-x86_64.AppImage.zsync",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2432.gf9fe424ef6-x86_64.AppImage.zsync"
+              "name": "Darktable-5.7.0+2447.gd6fe2d74d6-x86_64.AppImage.zsync",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2447.gd6fe2d74d6-x86_64.AppImage.zsync"
             }
           ]
         },
@@ -11246,7 +11246,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:20.771Z"
+      "updatedAt": "2026-11-29T12:13:05.486Z"
     },
     {
       "id": "digikam",
@@ -11585,7 +11585,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:22.053Z"
+      "updatedAt": "2026-11-29T12:13:06.989Z"
     },
     {
       "id": "rawtherapee",
@@ -12308,7 +12308,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:23.055Z"
+      "updatedAt": "2026-11-29T12:13:07.992Z"
     },
     {
       "id": "ardour",
@@ -12570,7 +12570,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:23.636Z"
+      "updatedAt": "2026-11-29T12:13:08.634Z"
     },
     {
       "id": "musescore",
@@ -13389,7 +13389,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:24.700Z"
+      "updatedAt": "2026-11-29T12:13:09.558Z"
     },
     {
       "id": "godot",
@@ -13464,7 +13464,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:26.032Z"
+      "updatedAt": "2026-11-29T12:13:10.830Z"
     },
     {
       "id": "openmw",
@@ -14073,7 +14073,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:27.021Z"
+      "updatedAt": "2026-11-29T12:13:11.770Z"
     },
     {
       "id": "dolphin-emu",
@@ -14093,7 +14093,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:27.582Z"
+      "updatedAt": "2026-11-29T12:13:12.359Z"
     },
     {
       "id": "pcsx2",
@@ -14101,6 +14101,102 @@
       "slug": "pcsx2",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "2.9.203",
+          "tag": "v2.9.203",
+          "name": "v2.9.203",
+          "releaseType": "Preview",
+          "date": "2026-11-29T02:45:56.000Z",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.203",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "pcsx2-v2.9.203-linux-appimage-x64-Qt.AppImage",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.203/pcsx2-v2.9.203-linux-appimage-x64-Qt.AppImage"
+            },
+            {
+              "name": "pcsx2-v2.9.203-linux-flatpak-x64-Qt.flatpak",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.203/pcsx2-v2.9.203-linux-flatpak-x64-Qt.flatpak"
+            },
+            {
+              "name": "pcsx2-v2.9.203-macos-Qt.tar.xz",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.203/pcsx2-v2.9.203-macos-Qt.tar.xz"
+            },
+            {
+              "name": "pcsx2-v2.9.203-windows-x64-Qt-symbols.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.203/pcsx2-v2.9.203-windows-x64-Qt-symbols.7z"
+            },
+            {
+              "name": "pcsx2-v2.9.203-windows-x64-Qt.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.203/pcsx2-v2.9.203-windows-x64-Qt.7z"
+            }
+          ]
+        },
+        {
+          "version": "2.9.202",
+          "tag": "v2.9.202",
+          "name": "v2.9.202",
+          "releaseType": "Preview",
+          "date": "2026-11-29T02:37:53.000Z",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.202",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "pcsx2-v2.9.202-linux-appimage-x64-Qt.AppImage",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.202/pcsx2-v2.9.202-linux-appimage-x64-Qt.AppImage"
+            },
+            {
+              "name": "pcsx2-v2.9.202-linux-flatpak-x64-Qt.flatpak",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.202/pcsx2-v2.9.202-linux-flatpak-x64-Qt.flatpak"
+            },
+            {
+              "name": "pcsx2-v2.9.202-macos-Qt.tar.xz",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.202/pcsx2-v2.9.202-macos-Qt.tar.xz"
+            },
+            {
+              "name": "pcsx2-v2.9.202-windows-x64-Qt-symbols.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.202/pcsx2-v2.9.202-windows-x64-Qt-symbols.7z"
+            },
+            {
+              "name": "pcsx2-v2.9.202-windows-x64-Qt.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.202/pcsx2-v2.9.202-windows-x64-Qt.7z"
+            }
+          ]
+        },
+        {
+          "version": "2.9.201",
+          "tag": "v2.9.201",
+          "name": "v2.9.201",
+          "releaseType": "Preview",
+          "date": "2026-11-28T12:14:26.000Z",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.201",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "pcsx2-v2.9.201-linux-appimage-x64-Qt.AppImage",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.201/pcsx2-v2.9.201-linux-appimage-x64-Qt.AppImage"
+            },
+            {
+              "name": "pcsx2-v2.9.201-linux-flatpak-x64-Qt.flatpak",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.201/pcsx2-v2.9.201-linux-flatpak-x64-Qt.flatpak"
+            },
+            {
+              "name": "pcsx2-v2.9.201-macos-Qt.tar.xz",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.201/pcsx2-v2.9.201-macos-Qt.tar.xz"
+            },
+            {
+              "name": "pcsx2-v2.9.201-windows-x64-Qt-symbols.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.201/pcsx2-v2.9.201-windows-x64-Qt-symbols.7z"
+            },
+            {
+              "name": "pcsx2-v2.9.201-windows-x64-Qt.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.201/pcsx2-v2.9.201-windows-x64-Qt.7z"
+            }
+          ]
+        },
         {
           "version": "2.9.200",
           "tag": "v2.9.200",
@@ -14964,105 +15060,9 @@
               "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.174/pcsx2-v2.9.174-windows-x64-Qt.7z"
             }
           ]
-        },
-        {
-          "version": "2.9.173",
-          "tag": "v2.9.173",
-          "name": "v2.9.173",
-          "releaseType": "Preview",
-          "date": "2026-11-12T03:34:22.000Z",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.173",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "pcsx2-v2.9.173-linux-appimage-x64-Qt.AppImage",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.173/pcsx2-v2.9.173-linux-appimage-x64-Qt.AppImage"
-            },
-            {
-              "name": "pcsx2-v2.9.173-linux-flatpak-x64-Qt.flatpak",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.173/pcsx2-v2.9.173-linux-flatpak-x64-Qt.flatpak"
-            },
-            {
-              "name": "pcsx2-v2.9.173-macos-Qt.tar.xz",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.173/pcsx2-v2.9.173-macos-Qt.tar.xz"
-            },
-            {
-              "name": "pcsx2-v2.9.173-windows-x64-Qt-symbols.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.173/pcsx2-v2.9.173-windows-x64-Qt-symbols.7z"
-            },
-            {
-              "name": "pcsx2-v2.9.173-windows-x64-Qt.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.173/pcsx2-v2.9.173-windows-x64-Qt.7z"
-            }
-          ]
-        },
-        {
-          "version": "2.9.169",
-          "tag": "v2.9.169",
-          "name": "v2.9.169",
-          "releaseType": "Preview",
-          "date": "2026-11-11T11:58:34.000Z",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.169",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "pcsx2-v2.9.169-linux-appimage-x64-Qt.AppImage",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.169/pcsx2-v2.9.169-linux-appimage-x64-Qt.AppImage"
-            },
-            {
-              "name": "pcsx2-v2.9.169-linux-flatpak-x64-Qt.flatpak",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.169/pcsx2-v2.9.169-linux-flatpak-x64-Qt.flatpak"
-            },
-            {
-              "name": "pcsx2-v2.9.169-macos-Qt.tar.xz",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.169/pcsx2-v2.9.169-macos-Qt.tar.xz"
-            },
-            {
-              "name": "pcsx2-v2.9.169-windows-x64-Qt-symbols.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.169/pcsx2-v2.9.169-windows-x64-Qt-symbols.7z"
-            },
-            {
-              "name": "pcsx2-v2.9.169-windows-x64-Qt.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.169/pcsx2-v2.9.169-windows-x64-Qt.7z"
-            }
-          ]
-        },
-        {
-          "version": "2.9.172",
-          "tag": "v2.9.172",
-          "name": "v2.9.172",
-          "releaseType": "Preview",
-          "date": "2026-11-10T15:58:00.000Z",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.172",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "pcsx2-v2.9.172-linux-appimage-x64-Qt.AppImage",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.172/pcsx2-v2.9.172-linux-appimage-x64-Qt.AppImage"
-            },
-            {
-              "name": "pcsx2-v2.9.172-linux-flatpak-x64-Qt.flatpak",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.172/pcsx2-v2.9.172-linux-flatpak-x64-Qt.flatpak"
-            },
-            {
-              "name": "pcsx2-v2.9.172-macos-Qt.tar.xz",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.172/pcsx2-v2.9.172-macos-Qt.tar.xz"
-            },
-            {
-              "name": "pcsx2-v2.9.172-windows-x64-Qt-symbols.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.172/pcsx2-v2.9.172-windows-x64-Qt-symbols.7z"
-            },
-            {
-              "name": "pcsx2-v2.9.172-windows-x64-Qt.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.172/pcsx2-v2.9.172-windows-x64-Qt.7z"
-            }
-          ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:28.696Z"
+      "updatedAt": "2026-11-29T12:13:13.407Z"
     },
     {
       "id": "rpcs3",
@@ -15401,7 +15401,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:29.512Z"
+      "updatedAt": "2026-11-29T12:13:14.196Z"
     },
     {
       "id": "ppsspp",
@@ -15450,7 +15450,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:30.462Z"
+      "updatedAt": "2026-11-29T12:13:15.048Z"
     },
     {
       "id": "retroarch",
@@ -15525,7 +15525,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:31.162Z"
+      "updatedAt": "2026-11-29T12:13:15.806Z"
     },
     {
       "id": "luanti",
@@ -15974,7 +15974,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:31.938Z"
+      "updatedAt": "2026-11-29T12:13:16.552Z"
     },
     {
       "id": "supertuxkart",
@@ -16465,7 +16465,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:32.783Z"
+      "updatedAt": "2026-11-29T12:13:17.543Z"
     },
     {
       "id": "openra",
@@ -18202,7 +18202,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:33.841Z"
+      "updatedAt": "2026-11-29T12:13:18.615Z"
     },
     {
       "id": "zed",
@@ -20251,7 +20251,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:35.406Z"
+      "updatedAt": "2026-11-29T12:13:20.198Z"
     },
     {
       "id": "vscodium",
@@ -20259,7 +20259,8 @@
       "slug": "vscodium",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:00:44.881Z"
+      "updatedAt": null,
+      "error": "terminated"
     },
     {
       "id": "neovim",
@@ -20272,7 +20273,7 @@
           "tag": "nightly",
           "name": "Nvim development (prerelease) build",
           "releaseType": "Nightly",
-          "date": "2026-11-28T05:17:12.000Z",
+          "date": "2026-11-29T05:18:02.000Z",
           "url": "https://github.com/neovim/neovim/releases/tag/nightly",
           "source": "GitHub",
           "prerelease": true,
@@ -20343,7 +20344,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:45.985Z"
+      "updatedAt": "2026-11-29T12:13:33.534Z"
     },
     {
       "id": "helix",
@@ -20351,7 +20352,7 @@
       "slug": "helix",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:00:46.750Z"
+      "updatedAt": "2026-11-29T12:13:34.295Z"
     },
     {
       "id": "wezterm",
@@ -20955,7 +20956,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:48.504Z"
+      "updatedAt": "2026-11-29T12:13:36.227Z"
     },
     {
       "id": "zellij",
@@ -21030,7 +21031,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:49.596Z"
+      "updatedAt": "2026-11-29T12:13:37.440Z"
     },
     {
       "id": "podman",
@@ -22571,7 +22572,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:00:51.050Z"
+      "updatedAt": "2026-11-29T12:13:39.049Z"
     },
     {
       "id": "qemu",
@@ -22910,7 +22911,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:51.766Z"
+      "updatedAt": "2026-11-29T12:13:39.932Z"
     },
     {
       "id": "deno",
@@ -22918,7 +22919,7 @@
       "slug": "deno",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:00:53.732Z"
+      "updatedAt": "2026-11-29T12:13:42.192Z"
     },
     {
       "id": "bevy",
@@ -23257,7 +23258,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:54.404Z"
+      "updatedAt": "2026-11-29T12:13:42.878Z"
     },
     {
       "id": "nextcloud",
@@ -23596,7 +23597,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:55.070Z"
+      "updatedAt": "2026-11-29T12:13:43.645Z"
     },
     {
       "id": "immich",
@@ -24457,7 +24458,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:56.471Z"
+      "updatedAt": "2026-11-29T12:13:45.122Z"
     },
     {
       "id": "home-assistant",
@@ -24796,7 +24797,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:57.172Z"
+      "updatedAt": "2026-11-29T12:13:45.916Z"
     },
     {
       "id": "jellyfin",
@@ -25135,7 +25136,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:58.186Z"
+      "updatedAt": "2026-11-29T12:13:46.934Z"
     },
     {
       "id": "kodi",
@@ -25474,7 +25475,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:00:58.987Z"
+      "updatedAt": "2026-11-29T12:13:47.775Z"
     },
     {
       "id": "syncthing",
@@ -28243,7 +28244,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:01:01.055Z"
+      "updatedAt": "2026-11-29T12:13:49.981Z"
     },
     {
       "id": "element",
@@ -28732,7 +28733,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:01:01.993Z"
+      "updatedAt": "2026-11-29T12:13:50.888Z"
     },
     {
       "id": "joplin",
@@ -31413,7 +31414,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:01:03.468Z"
+      "updatedAt": "2026-11-29T12:13:52.620Z"
     },
     {
       "id": "keepassxc",
@@ -32116,7 +32117,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:04.606Z"
+      "updatedAt": "2026-11-29T12:13:53.692Z"
     },
     {
       "id": "appflowy",
@@ -32297,7 +32298,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:01:06.045Z"
+      "updatedAt": "2026-11-29T12:13:55.128Z"
     },
     {
       "id": "brave",
@@ -34962,7 +34963,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-11-28T12:01:10.327Z"
+      "updatedAt": "2026-11-29T12:13:59.835Z"
     },
     {
       "id": "floorp",
@@ -35429,7 +35430,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:11.663Z"
+      "updatedAt": "2026-11-29T12:14:01.207Z"
     },
     {
       "id": "tor-browser",
@@ -35526,7 +35527,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:12.579Z"
+      "updatedAt": "2026-11-29T12:14:02.039Z"
     },
     {
       "id": "cosmic",
@@ -35733,7 +35734,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:13.230Z"
+      "updatedAt": "2026-11-29T12:14:02.790Z"
     },
     {
       "id": "kde-plasma",
@@ -35741,7 +35742,7 @@
       "slug": "kde-plasma",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:01:13.808Z"
+      "updatedAt": "2026-11-29T12:14:03.507Z"
     },
     {
       "id": "gnome-shell",
@@ -36080,7 +36081,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:15.002Z"
+      "updatedAt": "2026-11-29T12:14:05.279Z"
     },
     {
       "id": "openwrt",
@@ -36419,7 +36420,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:15.700Z"
+      "updatedAt": "2026-11-29T12:14:06.074Z"
     },
     {
       "id": "nix",
@@ -36427,7 +36428,7 @@
       "slug": "nix",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:01:16.326Z"
+      "updatedAt": "2026-11-29T12:14:06.646Z"
     },
     {
       "id": "incus",
@@ -36435,7 +36436,7 @@
       "slug": "incus",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-11-28T12:01:17.386Z"
+      "updatedAt": "2026-11-29T12:14:07.683Z"
     },
     {
       "id": "distrobox",
@@ -36590,7 +36591,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-11-28T12:01:18.132Z"
+      "updatedAt": "2026-11-29T12:14:08.455Z"
     }
   ]
 }
