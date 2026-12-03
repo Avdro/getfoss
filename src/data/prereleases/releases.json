@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-01T21:36:38.741Z",
+  "updatedAt": "2026-12-03T02:43:50.320Z",
   "applications": [
     {
       "id": "penpot",
@@ -339,7 +339,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:17.478Z"
+      "updatedAt": "2026-12-03T02:42:16.513Z"
     },
     {
       "id": "krita",
@@ -656,7 +656,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:19.384Z"
+      "updatedAt": "2026-12-03T02:42:18.142Z"
     },
     {
       "id": "gimp",
@@ -868,7 +868,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:21.369Z"
+      "updatedAt": "2026-12-03T02:42:19.608Z"
     },
     {
       "id": "inkscape",
@@ -1163,7 +1163,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:22.576Z"
+      "updatedAt": "2026-12-03T02:42:21.738Z"
     },
     {
       "id": "freecad",
@@ -1171,6 +1171,62 @@
       "slug": "freecad",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "weekly-2026.12.02",
+          "tag": "weekly-2026.12.02",
+          "name": "Development Build weekly-2026.12.02",
+          "releaseType": "Development",
+          "date": "2026-12-02T00:40:01.000Z",
+          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.12.02",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "freecad_source_weekly-2026.12.02.tar.gz",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/freecad_source_weekly-2026.12.02.tar.gz"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Linux-aarch64.AppImage",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Linux-aarch64.AppImage"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Linux-aarch64.AppImage.zsync",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Linux-aarch64.AppImage.zsync"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Linux-x86_64.AppImage",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Linux-x86_64.AppImage"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Linux-x86_64.AppImage.zsync",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Linux-x86_64.AppImage.zsync"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-macOS10-x86_64.dmg",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-macOS10-x86_64.dmg"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-macOS11-arm64.dmg",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-macOS11-arm64.dmg"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-macOS15-arm64.dmg",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-macOS15-arm64.dmg"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Windows-arm64-experimental.7z",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Windows-arm64-experimental.7z"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Windows-x86_64-installer.exe",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Windows-x86_64-installer.exe"
+            },
+            {
+              "name": "FreeCAD_weekly-2026.12.02-Windows-x86_64.7z",
+              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.12.02/FreeCAD_weekly-2026.12.02-Windows-x86_64.7z"
+            }
+          ]
+        },
         {
           "version": "26.3rc3",
           "tag": "26.3rc3",
@@ -3426,93 +3482,9 @@
               "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.24/FreeCAD_weekly-2026.06.24-Windows-x86_64.7z-SHA256.txt"
             }
           ]
-        },
-        {
-          "version": "weekly-2026.06.20",
-          "tag": "weekly-2026.06.20",
-          "name": "Development Build weekly-2026.06.20",
-          "releaseType": "Development",
-          "date": "2026-06-20T04:06:02.000Z",
-          "url": "https://github.com/FreeCAD/FreeCAD/releases/tag/weekly-2026.06.20",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "freecad_source_weekly-2026.06.20.tar.gz",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/freecad_source_weekly-2026.06.20.tar.gz"
-            },
-            {
-              "name": "freecad_source_weekly-2026.06.20.tar.gz-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/freecad_source_weekly-2026.06.20.tar.gz-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage.zsync",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-aarch64.AppImage.zsync"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage.zsync",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Linux-x86_64.AppImage.zsync"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS10-x86_64.dmg",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS10-x86_64.dmg"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS10-x86_64.dmg-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS10-x86_64.dmg-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS11-arm64.dmg",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS11-arm64.dmg"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS11-arm64.dmg-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS11-arm64.dmg-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS15-arm64.dmg",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS15-arm64.dmg"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-macOS15-arm64.dmg-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-macOS15-arm64.dmg-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Windows-x86_64-installer.exe",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Windows-x86_64-installer.exe"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Windows-x86_64-installer.exe-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Windows-x86_64-installer.exe-SHA256.txt"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Windows-x86_64.7z",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Windows-x86_64.7z"
-            },
-            {
-              "name": "FreeCAD_weekly-2026.06.20-Windows-x86_64.7z-SHA256.txt",
-              "url": "https://github.com/FreeCAD/FreeCAD/releases/download/weekly-2026.06.20/FreeCAD_weekly-2026.06.20-Windows-x86_64.7z-SHA256.txt"
-            }
-          ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:24.239Z"
+      "updatedAt": "2026-12-03T02:42:23.794Z"
     },
     {
       "id": "kicad",
@@ -3851,7 +3823,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:25.165Z"
+      "updatedAt": "2026-12-03T02:42:24.516Z"
     },
     {
       "id": "prusaslicer",
@@ -4608,7 +4580,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:26.341Z"
+      "updatedAt": "2026-12-03T02:42:26.925Z"
     },
     {
       "id": "orcaslicer",
@@ -5781,7 +5753,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:27.766Z"
+      "updatedAt": "2026-12-03T02:42:28.751Z"
     },
     {
       "id": "openscad",
@@ -6014,7 +5986,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:28.499Z"
+      "updatedAt": "2026-12-03T02:42:29.593Z"
     },
     {
       "id": "scribus",
@@ -6144,7 +6116,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:29.346Z"
+      "updatedAt": "2026-12-03T02:42:30.480Z"
     },
     {
       "id": "obs-studio",
@@ -8073,7 +8045,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:30.859Z"
+      "updatedAt": "2026-12-03T02:42:32.328Z"
     },
     {
       "id": "audacity",
@@ -8907,7 +8879,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:31.830Z"
+      "updatedAt": "2026-12-03T02:42:33.349Z"
     },
     {
       "id": "kdenlive",
@@ -8915,7 +8887,7 @@
       "slug": "kdenlive",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:35:32.441Z"
+      "updatedAt": "2026-12-03T02:42:34.007Z"
     },
     {
       "id": "shotcut",
@@ -10484,7 +10456,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:34.158Z"
+      "updatedAt": "2026-12-03T02:42:35.361Z"
     },
     {
       "id": "handbrake",
@@ -10554,7 +10526,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:35.398Z"
+      "updatedAt": "2026-12-03T02:42:36.828Z"
     },
     {
       "id": "darktable",
@@ -10565,40 +10537,40 @@
         {
           "version": "nightly",
           "tag": "nightly",
-          "name": "Darktable nightly build 20261201",
+          "name": "Darktable nightly build 20261203",
           "releaseType": "Nightly",
-          "date": "2026-12-01T00:44:49.000Z",
+          "date": "2026-12-03T00:41:52.000Z",
           "url": "https://github.com/darktable-org/darktable/releases/tag/nightly",
           "source": "GitHub",
           "prerelease": true,
           "assets": [
             {
-              "name": "Darktable-5.7.0+2472.gbca8212f62-aarch64.AppImage",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2472.gbca8212f62-aarch64.AppImage"
+              "name": "Darktable-5.7.0+2501.g38fda8a9e4-aarch64.AppImage",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2501.g38fda8a9e4-aarch64.AppImage"
             },
             {
-              "name": "Darktable-5.7.0+2472.gbca8212f62-aarch64.AppImage.zsync",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2472.gbca8212f62-aarch64.AppImage.zsync"
+              "name": "Darktable-5.7.0+2501.g38fda8a9e4-aarch64.AppImage.zsync",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2501.g38fda8a9e4-aarch64.AppImage.zsync"
             },
             {
-              "name": "darktable-5.7.0+2472.gbca8212f62-arm64.dmg",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2472.gbca8212f62-arm64.dmg"
+              "name": "darktable-5.7.0+2501.g38fda8a9e4-arm64.dmg",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2501.g38fda8a9e4-arm64.dmg"
             },
             {
-              "name": "darktable-5.7.0+2472.gbca8212f62-win64.exe",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2472.gbca8212f62-win64.exe"
+              "name": "darktable-5.7.0+2501.g38fda8a9e4-win64.exe",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2501.g38fda8a9e4-win64.exe"
             },
             {
-              "name": "darktable-5.7.0+2472.gbca8212f62-woa64.exe",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2472.gbca8212f62-woa64.exe"
+              "name": "darktable-5.7.0+2501.g38fda8a9e4-woa64.exe",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/darktable-5.7.0%2B2501.g38fda8a9e4-woa64.exe"
             },
             {
-              "name": "Darktable-5.7.0+2472.gbca8212f62-x86_64.AppImage",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2472.gbca8212f62-x86_64.AppImage"
+              "name": "Darktable-5.7.0+2501.g38fda8a9e4-x86_64.AppImage",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2501.g38fda8a9e4-x86_64.AppImage"
             },
             {
-              "name": "Darktable-5.7.0+2472.gbca8212f62-x86_64.AppImage.zsync",
-              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2472.gbca8212f62-x86_64.AppImage.zsync"
+              "name": "Darktable-5.7.0+2501.g38fda8a9e4-x86_64.AppImage.zsync",
+              "url": "https://github.com/darktable-org/darktable/releases/download/nightly/Darktable-5.7.0%2B2501.g38fda8a9e4-x86_64.AppImage.zsync"
             }
           ]
         },
@@ -11246,7 +11218,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:36.697Z"
+      "updatedAt": "2026-12-03T02:42:38.519Z"
     },
     {
       "id": "digikam",
@@ -11585,7 +11557,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:38.512Z"
+      "updatedAt": "2026-12-03T02:42:40.029Z"
     },
     {
       "id": "rawtherapee",
@@ -12308,7 +12280,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:39.629Z"
+      "updatedAt": "2026-12-03T02:42:41.763Z"
     },
     {
       "id": "ardour",
@@ -12570,7 +12542,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:40.198Z"
+      "updatedAt": "2026-12-03T02:42:42.483Z"
     },
     {
       "id": "musescore",
@@ -13389,7 +13361,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:41.253Z"
+      "updatedAt": "2026-12-03T02:42:44.864Z"
     },
     {
       "id": "godot",
@@ -13464,7 +13436,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:42.723Z"
+      "updatedAt": "2026-12-03T02:42:46.671Z"
     },
     {
       "id": "openmw",
@@ -14073,7 +14045,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:43.602Z"
+      "updatedAt": "2026-12-03T02:42:47.748Z"
     },
     {
       "id": "dolphin-emu",
@@ -14093,7 +14065,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:44.155Z"
+      "updatedAt": "2026-12-03T02:42:48.392Z"
     },
     {
       "id": "pcsx2",
@@ -14101,6 +14073,70 @@
       "slug": "pcsx2",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "2.9.208",
+          "tag": "v2.9.208",
+          "name": "v2.9.208",
+          "releaseType": "Preview",
+          "date": "2026-12-02T22:40:19.000Z",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.208",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "pcsx2-v2.9.208-linux-appimage-x64-Qt.AppImage",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.208/pcsx2-v2.9.208-linux-appimage-x64-Qt.AppImage"
+            },
+            {
+              "name": "pcsx2-v2.9.208-linux-flatpak-x64-Qt.flatpak",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.208/pcsx2-v2.9.208-linux-flatpak-x64-Qt.flatpak"
+            },
+            {
+              "name": "pcsx2-v2.9.208-macos-Qt.tar.xz",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.208/pcsx2-v2.9.208-macos-Qt.tar.xz"
+            },
+            {
+              "name": "pcsx2-v2.9.208-windows-x64-Qt-symbols.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.208/pcsx2-v2.9.208-windows-x64-Qt-symbols.7z"
+            },
+            {
+              "name": "pcsx2-v2.9.208-windows-x64-Qt.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.208/pcsx2-v2.9.208-windows-x64-Qt.7z"
+            }
+          ]
+        },
+        {
+          "version": "2.9.207",
+          "tag": "v2.9.207",
+          "name": "v2.9.207",
+          "releaseType": "Preview",
+          "date": "2026-12-02T16:54:01.000Z",
+          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.207",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "pcsx2-v2.9.207-linux-appimage-x64-Qt.AppImage",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.207/pcsx2-v2.9.207-linux-appimage-x64-Qt.AppImage"
+            },
+            {
+              "name": "pcsx2-v2.9.207-linux-flatpak-x64-Qt.flatpak",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.207/pcsx2-v2.9.207-linux-flatpak-x64-Qt.flatpak"
+            },
+            {
+              "name": "pcsx2-v2.9.207-macos-Qt.tar.xz",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.207/pcsx2-v2.9.207-macos-Qt.tar.xz"
+            },
+            {
+              "name": "pcsx2-v2.9.207-windows-x64-Qt-symbols.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.207/pcsx2-v2.9.207-windows-x64-Qt-symbols.7z"
+            },
+            {
+              "name": "pcsx2-v2.9.207-windows-x64-Qt.7z",
+              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.207/pcsx2-v2.9.207-windows-x64-Qt.7z"
+            }
+          ]
+        },
         {
           "version": "2.9.206",
           "tag": "v2.9.206",
@@ -14996,73 +15032,9 @@
               "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.179/pcsx2-v2.9.179-windows-x64-Qt.7z"
             }
           ]
-        },
-        {
-          "version": "2.9.178",
-          "tag": "v2.9.178",
-          "name": "v2.9.178",
-          "releaseType": "Preview",
-          "date": "2026-11-13T17:01:34.000Z",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.178",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "pcsx2-v2.9.178-linux-appimage-x64-Qt.AppImage",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.178/pcsx2-v2.9.178-linux-appimage-x64-Qt.AppImage"
-            },
-            {
-              "name": "pcsx2-v2.9.178-linux-flatpak-x64-Qt.flatpak",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.178/pcsx2-v2.9.178-linux-flatpak-x64-Qt.flatpak"
-            },
-            {
-              "name": "pcsx2-v2.9.178-macos-Qt.tar.xz",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.178/pcsx2-v2.9.178-macos-Qt.tar.xz"
-            },
-            {
-              "name": "pcsx2-v2.9.178-windows-x64-Qt-symbols.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.178/pcsx2-v2.9.178-windows-x64-Qt-symbols.7z"
-            },
-            {
-              "name": "pcsx2-v2.9.178-windows-x64-Qt.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.178/pcsx2-v2.9.178-windows-x64-Qt.7z"
-            }
-          ]
-        },
-        {
-          "version": "2.9.177",
-          "tag": "v2.9.177",
-          "name": "v2.9.177",
-          "releaseType": "Preview",
-          "date": "2026-11-13T17:00:58.000Z",
-          "url": "https://github.com/PCSX2/pcsx2/releases/tag/v2.9.177",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "pcsx2-v2.9.177-linux-appimage-x64-Qt.AppImage",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.177/pcsx2-v2.9.177-linux-appimage-x64-Qt.AppImage"
-            },
-            {
-              "name": "pcsx2-v2.9.177-linux-flatpak-x64-Qt.flatpak",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.177/pcsx2-v2.9.177-linux-flatpak-x64-Qt.flatpak"
-            },
-            {
-              "name": "pcsx2-v2.9.177-macos-Qt.tar.xz",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.177/pcsx2-v2.9.177-macos-Qt.tar.xz"
-            },
-            {
-              "name": "pcsx2-v2.9.177-windows-x64-Qt-symbols.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.177/pcsx2-v2.9.177-windows-x64-Qt-symbols.7z"
-            },
-            {
-              "name": "pcsx2-v2.9.177-windows-x64-Qt.7z",
-              "url": "https://github.com/PCSX2/pcsx2/releases/download/v2.9.177/pcsx2-v2.9.177-windows-x64-Qt.7z"
-            }
-          ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:45.299Z"
+      "updatedAt": "2026-12-03T02:42:50.105Z"
     },
     {
       "id": "rpcs3",
@@ -15401,7 +15373,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:46.093Z"
+      "updatedAt": "2026-12-03T02:42:51.033Z"
     },
     {
       "id": "ppsspp",
@@ -15450,7 +15422,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:46.956Z"
+      "updatedAt": "2026-12-03T02:42:52.166Z"
     },
     {
       "id": "retroarch",
@@ -15525,7 +15497,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:47.730Z"
+      "updatedAt": "2026-12-03T02:42:53.001Z"
     },
     {
       "id": "luanti",
@@ -15974,7 +15946,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:48.576Z"
+      "updatedAt": "2026-12-03T02:42:54.809Z"
     },
     {
       "id": "supertuxkart",
@@ -16465,7 +16437,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:35:49.641Z"
+      "updatedAt": "2026-12-03T02:42:56.217Z"
     },
     {
       "id": "openra",
@@ -18202,7 +18174,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:50.756Z"
+      "updatedAt": "2026-12-03T02:42:57.467Z"
     },
     {
       "id": "zed",
@@ -18210,6 +18182,74 @@
       "slug": "zed",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "1.32.0-pre",
+          "tag": "v1.32.0-pre",
+          "name": "v1.32.0-pre",
+          "releaseType": "Preview",
+          "date": "2026-12-02T16:05:54.000Z",
+          "url": "https://github.com/zed-industries/zed/releases/tag/v1.32.0-pre",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "bwrap-linux-aarch64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/bwrap-linux-aarch64.gz"
+            },
+            {
+              "name": "bwrap-linux-x86_64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/bwrap-linux-x86_64.gz"
+            },
+            {
+              "name": "Zed-aarch64.dmg",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-aarch64.dmg"
+            },
+            {
+              "name": "Zed-aarch64.exe",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-aarch64.exe"
+            },
+            {
+              "name": "zed-linux-aarch64.tar.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-linux-aarch64.tar.gz"
+            },
+            {
+              "name": "zed-linux-x86_64.tar.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-linux-x86_64.tar.gz"
+            },
+            {
+              "name": "zed-remote-server-linux-aarch64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-linux-aarch64.gz"
+            },
+            {
+              "name": "zed-remote-server-linux-x86_64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-linux-x86_64.gz"
+            },
+            {
+              "name": "zed-remote-server-macos-aarch64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-macos-aarch64.gz"
+            },
+            {
+              "name": "zed-remote-server-macos-x86_64.gz",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-macos-x86_64.gz"
+            },
+            {
+              "name": "zed-remote-server-windows-aarch64.zip",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-windows-aarch64.zip"
+            },
+            {
+              "name": "zed-remote-server-windows-x86_64.zip",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/zed-remote-server-windows-x86_64.zip"
+            },
+            {
+              "name": "Zed-x86_64.dmg",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-x86_64.dmg"
+            },
+            {
+              "name": "Zed-x86_64.exe",
+              "url": "https://github.com/zed-industries/zed/releases/download/v1.32.0-pre/Zed-x86_64.exe"
+            }
+          ]
+        },
         {
           "version": "1.31.0-pre",
           "tag": "v1.31.0-pre",
@@ -20181,77 +20221,9 @@
               "url": "https://github.com/zed-industries/zed/releases/download/v1.14.1-pre/Zed-x86_64.exe"
             }
           ]
-        },
-        {
-          "version": "1.13.1-pre",
-          "tag": "v1.13.1-pre",
-          "name": "v1.13.1-pre",
-          "releaseType": "Preview",
-          "date": "2026-07-27T18:21:43.000Z",
-          "url": "https://github.com/zed-industries/zed/releases/tag/v1.13.1-pre",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "bwrap-linux-aarch64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/bwrap-linux-aarch64.gz"
-            },
-            {
-              "name": "bwrap-linux-x86_64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/bwrap-linux-x86_64.gz"
-            },
-            {
-              "name": "Zed-aarch64.dmg",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/Zed-aarch64.dmg"
-            },
-            {
-              "name": "Zed-aarch64.exe",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/Zed-aarch64.exe"
-            },
-            {
-              "name": "zed-linux-aarch64.tar.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-linux-aarch64.tar.gz"
-            },
-            {
-              "name": "zed-linux-x86_64.tar.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-linux-x86_64.tar.gz"
-            },
-            {
-              "name": "zed-remote-server-linux-aarch64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-linux-aarch64.gz"
-            },
-            {
-              "name": "zed-remote-server-linux-x86_64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-linux-x86_64.gz"
-            },
-            {
-              "name": "zed-remote-server-macos-aarch64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-macos-aarch64.gz"
-            },
-            {
-              "name": "zed-remote-server-macos-x86_64.gz",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-macos-x86_64.gz"
-            },
-            {
-              "name": "zed-remote-server-windows-aarch64.zip",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-windows-aarch64.zip"
-            },
-            {
-              "name": "zed-remote-server-windows-x86_64.zip",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/zed-remote-server-windows-x86_64.zip"
-            },
-            {
-              "name": "Zed-x86_64.dmg",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/Zed-x86_64.dmg"
-            },
-            {
-              "name": "Zed-x86_64.exe",
-              "url": "https://github.com/zed-industries/zed/releases/download/v1.13.1-pre/Zed-x86_64.exe"
-            }
-          ]
         }
       ],
-      "updatedAt": "2026-12-01T21:35:52.595Z"
+      "updatedAt": "2026-12-03T02:42:59.465Z"
     },
     {
       "id": "vscodium",
@@ -20259,7 +20231,7 @@
       "slug": "vscodium",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:35:59.045Z"
+      "updatedAt": "2026-12-03T02:43:09.811Z"
     },
     {
       "id": "neovim",
@@ -20272,7 +20244,7 @@
           "tag": "nightly",
           "name": "Nvim development (prerelease) build",
           "releaseType": "Nightly",
-          "date": "2026-12-01T05:23:48.000Z",
+          "date": "2026-12-02T05:22:41.000Z",
           "url": "https://github.com/neovim/neovim/releases/tag/nightly",
           "source": "GitHub",
           "prerelease": true,
@@ -20343,7 +20315,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:00.371Z"
+      "updatedAt": "2026-12-03T02:43:11.190Z"
     },
     {
       "id": "helix",
@@ -20351,7 +20323,7 @@
       "slug": "helix",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:36:01.234Z"
+      "updatedAt": "2026-12-03T02:43:12.158Z"
     },
     {
       "id": "wezterm",
@@ -20955,7 +20927,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:03.046Z"
+      "updatedAt": "2026-12-03T02:43:15.131Z"
     },
     {
       "id": "zellij",
@@ -21030,7 +21002,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:04.367Z"
+      "updatedAt": "2026-12-03T02:43:16.312Z"
     },
     {
       "id": "podman",
@@ -22571,7 +22543,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:06.112Z"
+      "updatedAt": "2026-12-03T02:43:18.136Z"
     },
     {
       "id": "qemu",
@@ -22910,7 +22882,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:07.163Z"
+      "updatedAt": "2026-12-03T02:43:18.852Z"
     },
     {
       "id": "deno",
@@ -22918,7 +22890,7 @@
       "slug": "deno",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:36:09.561Z"
+      "updatedAt": "2026-12-03T02:43:21.641Z"
     },
     {
       "id": "bevy",
@@ -23257,7 +23229,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:10.453Z"
+      "updatedAt": "2026-12-03T02:43:22.431Z"
     },
     {
       "id": "nextcloud",
@@ -23596,7 +23568,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:11.312Z"
+      "updatedAt": "2026-12-03T02:43:23.216Z"
     },
     {
       "id": "immich",
@@ -24457,7 +24429,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:13.011Z"
+      "updatedAt": "2026-12-03T02:43:24.927Z"
     },
     {
       "id": "home-assistant",
@@ -24465,6 +24437,50 @@
       "slug": "home-assistant",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "2026.12.0b7",
+          "tag": "2026.12.0b7",
+          "name": "2026.12.0b7",
+          "releaseType": "Preview",
+          "date": "2026-12-02T16:16:15.000Z",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b7",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": []
+        },
+        {
+          "version": "2026.12.0b6",
+          "tag": "2026.12.0b6",
+          "name": "2026.12.0b6",
+          "releaseType": "Preview",
+          "date": "2026-12-02T11:49:44.000Z",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b6",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": []
+        },
+        {
+          "version": "2026.12.0b5",
+          "tag": "2026.12.0b5",
+          "name": "2026.12.0b5",
+          "releaseType": "Preview",
+          "date": "2026-12-02T00:35:39.000Z",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b5",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": []
+        },
+        {
+          "version": "2026.12.0b4",
+          "tag": "2026.12.0b4",
+          "name": "2026.12.0b4",
+          "releaseType": "Preview",
+          "date": "2026-12-01T23:54:35.000Z",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b4",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": []
+        },
         {
           "version": "2026.12.0b3",
           "tag": "2026.12.0b3",
@@ -24750,53 +24766,9 @@
           "source": "GitHub",
           "prerelease": true,
           "assets": []
-        },
-        {
-          "version": "2026.9.0b2",
-          "tag": "2026.9.0b2",
-          "name": "2026.9.0b2",
-          "releaseType": "Preview",
-          "date": "2026-08-28T20:12:59.000Z",
-          "url": "https://github.com/home-assistant/core/releases/tag/2026.9.0b2",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": []
-        },
-        {
-          "version": "2026.9.0b1",
-          "tag": "2026.9.0b1",
-          "name": "2026.9.0b1",
-          "releaseType": "Preview",
-          "date": "2026-08-27T16:35:10.000Z",
-          "url": "https://github.com/home-assistant/core/releases/tag/2026.9.0b1",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": []
-        },
-        {
-          "version": "2026.9.0b0",
-          "tag": "2026.9.0b0",
-          "name": "2026.9.0b0",
-          "releaseType": "Preview",
-          "date": "2026-08-26T19:15:42.000Z",
-          "url": "https://github.com/home-assistant/core/releases/tag/2026.9.0b0",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": []
-        },
-        {
-          "version": "2026.8.0b6",
-          "tag": "2026.8.0b6",
-          "name": "2026.8.0b6",
-          "releaseType": "Preview",
-          "date": "2026-08-05T09:59:47.000Z",
-          "url": "https://github.com/home-assistant/core/releases/tag/2026.8.0b6",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:13.999Z"
+      "updatedAt": "2026-12-03T02:43:25.829Z"
     },
     {
       "id": "jellyfin",
@@ -25135,7 +25107,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:15.180Z"
+      "updatedAt": "2026-12-03T02:43:27.159Z"
     },
     {
       "id": "kodi",
@@ -25474,7 +25446,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:16.143Z"
+      "updatedAt": "2026-12-03T02:43:28.160Z"
     },
     {
       "id": "syncthing",
@@ -28243,7 +28215,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:18.221Z"
+      "updatedAt": "2026-12-03T02:43:30.494Z"
     },
     {
       "id": "element",
@@ -28732,7 +28704,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:19.184Z"
+      "updatedAt": "2026-12-03T02:43:31.454Z"
     },
     {
       "id": "joplin",
@@ -31413,7 +31385,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:21.085Z"
+      "updatedAt": "2026-12-03T02:43:32.926Z"
     },
     {
       "id": "keepassxc",
@@ -32116,7 +32088,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:22.465Z"
+      "updatedAt": "2026-12-03T02:43:34.521Z"
     },
     {
       "id": "appflowy",
@@ -32297,7 +32269,7 @@
           ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:24.030Z"
+      "updatedAt": "2026-12-03T02:43:35.913Z"
     },
     {
       "id": "brave",
@@ -32305,6 +32277,550 @@
       "slug": "brave",
       "releaseCount": 30,
       "releases": [
+        {
+          "version": "1.103.1",
+          "tag": "v1.103.1",
+          "name": "Nightly v1.103.1 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Nightly",
+          "date": "2026-12-03T01:14:48.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.103.1",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "brave-browser-nightly-1.103.1-1.x86_64.rpm",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-1.x86_64.rpm"
+            },
+            {
+              "name": "brave-browser-nightly-1.103.1-1.x86_64.rpm.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-1.x86_64.rpm.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.103.1-1.x86_64.rpm.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-1.x86_64.rpm.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly-1.103.1-linux-amd64.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-linux-amd64.zip"
+            },
+            {
+              "name": "brave-browser-nightly-1.103.1-linux-amd64.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-linux-amd64.zip.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.103.1-linux-amd64.zip.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly-1.103.1-linux-amd64.zip.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly_1.103.1_amd64.deb",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly_1.103.1_amd64.deb"
+            },
+            {
+              "name": "brave-browser-nightly_1.103.1_amd64.deb.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly_1.103.1_amd64.deb.sha256"
+            },
+            {
+              "name": "brave-browser-nightly_1.103.1_amd64.deb.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-browser-nightly_1.103.1_amd64.deb.sha256.asc"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-1.x86_64.rpm",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-1.x86_64.rpm"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-1.x86_64.rpm.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-1.x86_64.rpm.sha256"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-1.x86_64.rpm.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-1.x86_64.rpm.sha256.asc"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-linux-amd64.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-linux-amd64.zip"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-linux-amd64.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-linux-amd64.zip.sha256"
+            },
+            {
+              "name": "brave-origin-nightly-1.103.1-linux-amd64.zip.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly-1.103.1-linux-amd64.zip.sha256.asc"
+            },
+            {
+              "name": "brave-origin-nightly_1.103.1_amd64.deb",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly_1.103.1_amd64.deb"
+            },
+            {
+              "name": "brave-origin-nightly_1.103.1_amd64.deb.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly_1.103.1_amd64.deb.sha256"
+            },
+            {
+              "name": "brave-origin-nightly_1.103.1_amd64.deb.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-nightly_1.103.1_amd64.deb.sha256.asc"
+            },
+            {
+              "name": "brave-origin-v1.103.1-linux-x64-symbols.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-v1.103.1-linux-x64-symbols.zip"
+            },
+            {
+              "name": "brave-origin-v1.103.1-linux-x64-symbols.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.103.1/brave-origin-v1.103.1-linux-x64-symbols.zip.sha256"
+            }
+          ]
+        },
+        {
+          "version": "1.102.60",
+          "tag": "v1.102.60",
+          "name": "Nightly v1.102.60 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Nightly",
+          "date": "2026-12-02T17:10:35.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.60",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "brave-browser-nightly-1.102.60-1.x86_64.rpm",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-1.x86_64.rpm"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.60-1.x86_64.rpm.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-1.x86_64.rpm.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.60-1.x86_64.rpm.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-1.x86_64.rpm.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.60-linux-amd64.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-linux-amd64.zip"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.60-linux-amd64.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-linux-amd64.zip.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.60-linux-amd64.zip.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/brave-browser-nightly-1.102.60-linux-amd64.zip.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-universal.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-x64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.60/Brave-Browser-Nightly-x64.dmg.sha256"
+            }
+          ]
+        },
+        {
+          "version": "1.102.59",
+          "tag": "v1.102.59",
+          "name": "Nightly v1.102.59 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Nightly",
+          "date": "2026-12-02T13:43:45.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.59",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Bravearm64Universal.apk",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/Bravearm64Universal.apk"
+            },
+            {
+              "name": "Bravearm64Universal.apk.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/Bravearm64Universal.apk.sha256"
+            },
+            {
+              "name": "Bravearm64Universal.apk.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/Bravearm64Universal.apk.sha256.asc"
+            },
+            {
+              "name": "BraveMonoarm.apk",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm.apk"
+            },
+            {
+              "name": "BraveMonoarm.apk.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm.apk.sha256"
+            },
+            {
+              "name": "BraveMonoarm.apk.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm.apk.sha256.asc"
+            },
+            {
+              "name": "BraveMonoarm64.aab",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.aab"
+            },
+            {
+              "name": "BraveMonoarm64.aab.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.aab.sha256"
+            },
+            {
+              "name": "BraveMonoarm64.aab.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.aab.sha256.asc"
+            },
+            {
+              "name": "BraveMonoarm64.apk",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.apk"
+            },
+            {
+              "name": "BraveMonoarm64.apk.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.apk.sha256"
+            },
+            {
+              "name": "BraveMonoarm64.apk.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonoarm64.apk.sha256.asc"
+            },
+            {
+              "name": "BraveMonox64.apk",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox64.apk"
+            },
+            {
+              "name": "BraveMonox64.apk.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox64.apk.sha256"
+            },
+            {
+              "name": "BraveMonox64.apk.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox64.apk.sha256.asc"
+            },
+            {
+              "name": "BraveMonox86.apk",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox86.apk"
+            },
+            {
+              "name": "BraveMonox86.apk.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox86.apk.sha256"
+            },
+            {
+              "name": "BraveMonox86.apk.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.59/BraveMonox86.apk.sha256.asc"
+            }
+          ]
+        },
+        {
+          "version": "1.102.58",
+          "tag": "v1.102.58",
+          "name": "Nightly v1.102.58 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Nightly",
+          "date": "2026-12-02T13:23:05.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.58",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "brave-browser-nightly-1.102.58-1.aarch64.rpm",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.aarch64.rpm"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-1.aarch64.rpm.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.aarch64.rpm.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-1.aarch64.rpm.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.aarch64.rpm.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-1.x86_64.rpm",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.x86_64.rpm"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-1.x86_64.rpm.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.x86_64.rpm.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-1.x86_64.rpm.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-1.x86_64.rpm.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-amd64.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-amd64.zip"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-amd64.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-amd64.zip.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-amd64.zip.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-amd64.zip.sha256.asc"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-arm64.zip",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-arm64.zip"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-arm64.zip.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-arm64.zip.sha256"
+            },
+            {
+              "name": "brave-browser-nightly-1.102.58-linux-arm64.zip.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/brave-browser-nightly-1.102.58-linux-arm64.zip.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-universal.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.58/Brave-Browser-Nightly-universal.dmg.sha256"
+            }
+          ]
+        },
+        {
+          "version": "1.101.61",
+          "tag": "v1.101.61",
+          "name": "Beta v1.101.61 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Beta",
+          "date": "2026-12-02T09:42:55.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.101.61",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Brave-Browser-Beta-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Beta-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-arm64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Beta-arm64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Beta-arm64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-arm64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-arm64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.dmg"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.pkg"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-universal.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-universal.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Beta-x64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Browser-Beta-x64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Origin-Beta-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Origin-Beta-arm64.dmg"
+            },
+            {
+              "name": "Brave-Origin-Beta-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.61/Brave-Origin-Beta-arm64.dmg.sha256"
+            }
+          ]
+        },
+        {
+          "version": "1.102.57",
+          "tag": "v1.102.57",
+          "name": "Nightly v1.102.57 (Chromium 159.0.8154.34) \n\n",
+          "releaseType": "Nightly",
+          "date": "2026-12-02T05:45:21.000Z",
+          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.57",
+          "source": "GitHub",
+          "prerelease": true,
+          "assets": [
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-universal.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-universal.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.dmg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.dmg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.dmg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.dmg.sha256.asc"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.pkg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.pkg"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.pkg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.pkg.sha256"
+            },
+            {
+              "name": "Brave-Browser-Nightly-x64.pkg.sha256.asc",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Browser-Nightly-x64.pkg.sha256.asc"
+            },
+            {
+              "name": "Brave-Origin-Nightly-arm64.dmg",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Origin-Nightly-arm64.dmg"
+            },
+            {
+              "name": "Brave-Origin-Nightly-arm64.dmg.sha256",
+              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.57/Brave-Origin-Nightly-arm64.dmg.sha256"
+            }
+          ]
+        },
         {
           "version": "1.102.54",
           "tag": "v1.102.54",
@@ -34368,553 +34884,9 @@
               "url": "https://github.com/brave/brave-browser/releases/download/v1.101.56/Brave-Browser-Beta-x64.dmg.sha256"
             }
           ]
-        },
-        {
-          "version": "1.102.37",
-          "tag": "v1.102.37",
-          "name": "Nightly v1.102.37 (Chromium 159.0.8154.18) \n\n",
-          "releaseType": "Nightly",
-          "date": "2026-11-25T01:08:44.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.37",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "brave-browser-nightly-1.102.37-1.x86_64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-1.x86_64.rpm"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.37-1.x86_64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-1.x86_64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.37-1.x86_64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-1.x86_64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.37-linux-amd64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-linux-amd64.zip"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.37-linux-amd64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-linux-amd64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.37-linux-amd64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/brave-browser-nightly-1.102.37-linux-amd64.zip.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-universal.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-x64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.37/Brave-Browser-Nightly-x64.dmg.sha256"
-            }
-          ]
-        },
-        {
-          "version": "1.102.36",
-          "tag": "v1.102.36",
-          "name": "Nightly v1.102.36 (Chromium 159.0.8154.18) \n\n",
-          "releaseType": "Nightly",
-          "date": "2026-11-24T17:13:19.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.36",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "brave-browser-nightly-1.102.36-1.x86_64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-1.x86_64.rpm"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.36-1.x86_64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-1.x86_64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.36-1.x86_64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-1.x86_64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.36-linux-amd64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-linux-amd64.zip"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.36-linux-amd64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-linux-amd64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.36-linux-amd64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/brave-browser-nightly-1.102.36-linux-amd64.zip.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-universal.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-x64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.36/Brave-Browser-Nightly-x64.dmg.sha256"
-            }
-          ]
-        },
-        {
-          "version": "1.102.35",
-          "tag": "v1.102.35",
-          "name": "Nightly v1.102.35 (Chromium 159.0.8154.18) \n\n",
-          "releaseType": "Nightly",
-          "date": "2026-11-24T13:43:08.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.35",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "Bravearm64Universal.apk",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/Bravearm64Universal.apk"
-            },
-            {
-              "name": "Bravearm64Universal.apk.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/Bravearm64Universal.apk.sha256"
-            },
-            {
-              "name": "Bravearm64Universal.apk.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/Bravearm64Universal.apk.sha256.asc"
-            },
-            {
-              "name": "BraveMonoarm.apk",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm.apk"
-            },
-            {
-              "name": "BraveMonoarm.apk.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm.apk.sha256"
-            },
-            {
-              "name": "BraveMonoarm.apk.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm.apk.sha256.asc"
-            },
-            {
-              "name": "BraveMonoarm64.aab",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.aab"
-            },
-            {
-              "name": "BraveMonoarm64.aab.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.aab.sha256"
-            },
-            {
-              "name": "BraveMonoarm64.aab.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.aab.sha256.asc"
-            },
-            {
-              "name": "BraveMonoarm64.apk",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.apk"
-            },
-            {
-              "name": "BraveMonoarm64.apk.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.apk.sha256"
-            },
-            {
-              "name": "BraveMonoarm64.apk.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonoarm64.apk.sha256.asc"
-            },
-            {
-              "name": "BraveMonox64.apk",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox64.apk"
-            },
-            {
-              "name": "BraveMonox64.apk.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox64.apk.sha256"
-            },
-            {
-              "name": "BraveMonox64.apk.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox64.apk.sha256.asc"
-            },
-            {
-              "name": "BraveMonox86.apk",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox86.apk"
-            },
-            {
-              "name": "BraveMonox86.apk.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox86.apk.sha256"
-            },
-            {
-              "name": "BraveMonox86.apk.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.35/BraveMonox86.apk.sha256.asc"
-            }
-          ]
-        },
-        {
-          "version": "1.102.34",
-          "tag": "v1.102.34",
-          "name": "Nightly v1.102.34 (Chromium 159.0.8154.18) \n\n",
-          "releaseType": "Nightly",
-          "date": "2026-11-24T13:23:15.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.34",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "brave-browser-nightly-1.102.34-1.aarch64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.aarch64.rpm"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-1.aarch64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.aarch64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-1.aarch64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.aarch64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-1.x86_64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.x86_64.rpm"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-1.x86_64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.x86_64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-1.x86_64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-1.x86_64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-amd64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-amd64.zip"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-amd64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-amd64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-amd64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-amd64.zip.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-arm64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-arm64.zip"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-arm64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-arm64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.34-linux-arm64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/brave-browser-nightly-1.102.34-linux-arm64.zip.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-universal.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.34/Brave-Browser-Nightly-universal.dmg.sha256"
-            }
-          ]
-        },
-        {
-          "version": "1.101.55",
-          "tag": "v1.101.55",
-          "name": "Beta v1.101.55 (Chromium 158.0.8127.42) \n\n",
-          "releaseType": "Beta",
-          "date": "2026-11-24T05:11:14.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.101.55",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "brave-browser-beta-1.101.55-1.aarch64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.aarch64.rpm"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-1.aarch64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.aarch64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-1.aarch64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.aarch64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-1.x86_64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.x86_64.rpm"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-1.x86_64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.x86_64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-1.x86_64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-1.x86_64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-amd64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-amd64.zip"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-amd64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-amd64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-amd64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-amd64.zip.sha256.asc"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-arm64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-arm64.zip"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-arm64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-arm64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-beta-1.101.55-linux-arm64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/brave-browser-beta-1.101.55-linux-arm64.zip.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.pkg"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Beta-arm64.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-arm64.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Beta-universal.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-universal.dmg"
-            },
-            {
-              "name": "Brave-Browser-Beta-universal.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.101.55/Brave-Browser-Beta-universal.dmg.sha256"
-            }
-          ]
-        },
-        {
-          "version": "1.102.33",
-          "tag": "v1.102.33",
-          "name": "Nightly v1.102.33 (Chromium 159.0.8154.18) \n\n",
-          "releaseType": "Nightly",
-          "date": "2026-11-24T01:14:48.000Z",
-          "url": "https://github.com/brave/brave-browser/releases/tag/v1.102.33",
-          "source": "GitHub",
-          "prerelease": true,
-          "assets": [
-            {
-              "name": "brave-browser-nightly-1.102.33-1.x86_64.rpm",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-1.x86_64.rpm"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.33-1.x86_64.rpm.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-1.x86_64.rpm.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.33-1.x86_64.rpm.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-1.x86_64.rpm.sha256.asc"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.33-linux-amd64.zip",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-linux-amd64.zip"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.33-linux-amd64.zip.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-linux-amd64.zip.sha256"
-            },
-            {
-              "name": "brave-browser-nightly-1.102.33-linux-amd64.zip.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/brave-browser-nightly-1.102.33-linux-amd64.zip.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-arm64.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-arm64.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.dmg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.dmg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.dmg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.pkg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.pkg.sha256"
-            },
-            {
-              "name": "Brave-Browser-Nightly-universal.pkg.sha256.asc",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-universal.pkg.sha256.asc"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-x64.dmg"
-            },
-            {
-              "name": "Brave-Browser-Nightly-x64.dmg.sha256",
-              "url": "https://github.com/brave/brave-browser/releases/download/v1.102.33/Brave-Browser-Nightly-x64.dmg.sha256"
-            }
-          ]
         }
       ],
-      "updatedAt": "2026-12-01T21:36:28.333Z"
+      "updatedAt": "2026-12-03T02:43:40.942Z"
     },
     {
       "id": "floorp",
@@ -35381,14 +35353,25 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:29.737Z"
+      "updatedAt": "2026-12-03T02:43:42.543Z"
     },
     {
       "id": "tor-browser",
       "name": "Tor Browser",
       "slug": "tor-browser",
-      "releaseCount": 8,
+      "releaseCount": 9,
       "releases": [
+        {
+          "version": "FIREFOX_NIGHTLY_162_END",
+          "tag": "FIREFOX_NIGHTLY_162_END",
+          "name": "FIREFOX_NIGHTLY_162_END",
+          "releaseType": "Nightly",
+          "date": null,
+          "url": "https://gitlab.torproject.org/tpo/applications/tor-browser/-/tree/FIREFOX_NIGHTLY_162_END",
+          "source": "GitLab",
+          "prerelease": true,
+          "assets": []
+        },
         {
           "version": "FIREFOX_NIGHTLY_161_END",
           "tag": "FIREFOX_NIGHTLY_161_END",
@@ -35478,7 +35461,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:30.876Z"
+      "updatedAt": "2026-12-03T02:43:43.350Z"
     },
     {
       "id": "cosmic",
@@ -35685,7 +35668,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:31.672Z"
+      "updatedAt": "2026-12-03T02:43:44.112Z"
     },
     {
       "id": "kde-plasma",
@@ -35693,7 +35676,7 @@
       "slug": "kde-plasma",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:36:32.474Z"
+      "updatedAt": "2026-12-03T02:43:44.871Z"
     },
     {
       "id": "gnome-shell",
@@ -36010,17 +35993,6 @@
           "assets": []
         },
         {
-          "version": "40.alpha.1",
-          "tag": "40.alpha.1",
-          "name": "40.alpha.1",
-          "releaseType": "Alpha",
-          "date": "2021-01-14T16:04:01.000Z",
-          "url": "https://gitlab.gnome.org/GNOME/gnome-shell/-/releases/40.alpha.1",
-          "source": "GitLab",
-          "prerelease": true,
-          "assets": []
-        },
-        {
           "version": "51.rc",
           "tag": "51.rc",
           "name": "51.rc",
@@ -36030,9 +36002,20 @@
           "source": "GitLab",
           "prerelease": true,
           "assets": []
+        },
+        {
+          "version": "51.beta",
+          "tag": "51.beta",
+          "name": "51.beta",
+          "releaseType": "Beta",
+          "date": null,
+          "url": "https://gitlab.gnome.org/GNOME/gnome-shell/-/tree/51.beta",
+          "source": "GitLab",
+          "prerelease": true,
+          "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:34.815Z"
+      "updatedAt": "2026-12-03T02:43:46.578Z"
     },
     {
       "id": "openwrt",
@@ -36371,7 +36354,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:35.695Z"
+      "updatedAt": "2026-12-03T02:43:47.372Z"
     },
     {
       "id": "nix",
@@ -36379,7 +36362,7 @@
       "slug": "nix",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:36:36.267Z"
+      "updatedAt": "2026-12-03T02:43:48.079Z"
     },
     {
       "id": "incus",
@@ -36387,7 +36370,7 @@
       "slug": "incus",
       "releaseCount": 0,
       "releases": [],
-      "updatedAt": "2026-12-01T21:36:37.418Z"
+      "updatedAt": "2026-12-03T02:43:49.150Z"
     },
     {
       "id": "distrobox",
@@ -36542,7 +36525,7 @@
           "assets": []
         }
       ],
-      "updatedAt": "2026-12-01T21:36:38.390Z"
+      "updatedAt": "2026-12-03T02:43:49.970Z"
     }
   ]
 }
